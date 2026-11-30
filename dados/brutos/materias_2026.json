@@ -58667,5 +58667,57 @@
 "autores": [
 75
 ]
+},
+{
+"id": 12045,
+"__str__": "Emenda Parlamentar nº 25 de 2026",
+"link_detail_backend": "/materia/12045",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-11-30T14:33:16Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 25,
+"ano": 2026,
+"numero_protocolo": 1253,
+"data_apresentacao": "2026-11-30",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Nº ____/2026\nAo Projeto de Lei do Executivo nº 34, de 28 de setembro de 2026 (LOA 2027), que Destina recursos a exames diagnósticos e à vacinação no SUS e\nao apoio à edição de 2027 da Marcha para Jesus em Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12045/emenda_impositiva_loa_2027_pastor_junior_1.pdf",
+"data_ultima_atualizacao": "2026-11-30T11:39:56.293334-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
 }
 ]

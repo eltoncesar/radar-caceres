@@ -157282,5 +157282,14 @@
 "primeiro_autor": true,
 "autor": 75,
 "materia": 12044
+},
+{
+"id": 17874,
+"__str__": "Autoria: PASTOR JÚNIOR - Emenda Parlamentar nº 25 de 2026",
+"link_detail_backend": "/materia/autoria/17874",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12045
 }
 ]

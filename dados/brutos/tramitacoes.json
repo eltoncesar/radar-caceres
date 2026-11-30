@@ -288322,5 +288322,23 @@
 "materia": 12044,
 "unidade_tramitacao_local": 19,
 "unidade_tramitacao_destino": 2
+},
+{
+"id": 64762,
+"__str__": "Emenda Parlamentar nº 25 de 2026 | Deliberada para Leitura em Plenário | 30/11/2026",
+"link_detail_backend": "/materia/tramitacao/64762",
+"metadata": {},
+"timestamp": "2026-11-30T11:39:56.202940-04:00",
+"data_tramitacao": "2026-11-30",
+"data_encaminhamento": "2026-11-30",
+"urgente": false,
+"turno": "",
+"texto": "",
+"data_fim_prazo": null,
+"ultima_edicao": "2026-11-30T11:39:39.612808-04:00",
+"status": 52,
+"materia": 12045,
+"unidade_tramitacao_local": 19,
+"unidade_tramitacao_destino": 2
 }
 ]

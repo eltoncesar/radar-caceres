@@ -72358,7 +72358,9 @@
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
 "local_origem_externa": null,
-"anexadas": [],
+"anexadas": [
+11925
+],
 "autores": [
 71
 ]
@@ -72785,7 +72787,9 @@
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
 "local_origem_externa": null,
-"anexadas": [],
+"anexadas": [
+11924
+],
 "autores": [
 119,
 71,
