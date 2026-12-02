@@ -157291,5 +157291,41 @@
 "primeiro_autor": true,
 "autor": 76,
 "materia": 12045
+},
+{
+"id": 17875,
+"__str__": "Autoria: Antônia Eliene Liberato Dias - Prefeita - Veto (Executivo) nº 3 de 2026",
+"link_detail_backend": "/materia/autoria/17875",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 79,
+"materia": 12046
+},
+{
+"id": 17876,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Indicação nº 732 de 2026",
+"link_detail_backend": "/materia/autoria/17876",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12047
+},
+{
+"id": 17877,
+"__str__": "Autoria: PASTOR JÚNIOR - Moção nº 98 de 2026",
+"link_detail_backend": "/materia/autoria/17877",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12048
+},
+{
+"id": 17878,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 733 de 2026",
+"link_detail_backend": "/materia/autoria/17878",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12049
 }
 ]

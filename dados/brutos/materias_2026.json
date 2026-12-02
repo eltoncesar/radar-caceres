@@ -58719,5 +58719,183 @@
 "autores": [
 76
 ]
+},
+{
+"id": 12046,
+"__str__": "Veto (Executivo) nº 3 de 2026",
+"link_detail_backend": "/materia/12046",
+"metadata": {},
+"numero": 3,
+"ano": 2026,
+"numero_protocolo": 1254,
+"data_apresentacao": "2026-12-01",
+"tipo_apresentacao": "E",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "VETO PARCIAL AO PROJETO DE LEI COMPLEMENTAR N.º 254,  DE 11 DE JULHO DE 2026",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12046/lei_complementar_no_260_de_30_de_novembro_de_2026.pdf",
+"data_ultima_atualizacao": "2026-12-01T10:25:17.218623-04:00",
+"ultima_edicao": "2026-12-01T10:24:26.366316-04:00",
+"tipo": 19,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+79
+]
+},
+{
+"id": 12047,
+"__str__": "Indicação nº 732 de 2026",
+"link_detail_backend": "/materia/12047",
+"metadata": {},
+"numero": 732,
+"ano": 2026,
+"numero_protocolo": 1255,
+"data_apresentacao": "2026-12-01",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Indicação a Excelentíssima Senhora Prefeita Municipal de Cáceres, com cópias à Secretaria Municipal de Infraestrutura, solicitando a realização de mutirão de limpeza, retirada de lixo e entulhos, manutenção e fiscalização contra o descarte irregular de resíduos no bairro Santa Rosa, na região entre a Rua das Maravilhas e a Vila Irene, em Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12047/indicacao_a_prefeita_municipal_de_caceres_com_copia_para_a_secretaria_de_infraestrutura_solicitacao_a_limpeza_retirada_de_lixo_e_entulhos_no_bairro_santa_rosa.pdf",
+"data_ultima_atualizacao": "2026-12-01T11:22:55.771611-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+71
+]
+},
+{
+"id": 12048,
+"__str__": "Moção nº 98 de 2026",
+"link_detail_backend": "/materia/12048",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-01T15:21:12Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 98,
+"ano": 2026,
+"numero_protocolo": 1256,
+"data_apresentacao": "2026-12-01",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "É com profunda tristeza e indignação que esta Casa de Leis registra o \nfalecimento de Kátia Aparecida da Silva Ramos Vilanova, de 36 anos, motorista \npor aplicativo, que teve sua vida brutalmente interrompida em Cáceres enquanto \nexercia, com dignidade, o seu trabalho.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12048/mocao_de_pesar_katia.pdf",
+"data_ultima_atualizacao": "2026-12-01T12:12:30.273851-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12049,
+"__str__": "Indicação nº 733 de 2026",
+"link_detail_backend": "/materia/12049",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-01T15:53:04Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 733,
+"ano": 2026,
+"numero_protocolo": 1257,
+"data_apresentacao": "2026-12-01",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e\nregimentais, vem, respeitosamente, indicar à Secretaria de Estado de Segurança\nPública (SESP-MT) a implantação e a expansão, no Município de Cáceres, do\nPrograma Vigia Mais Motorista, alcançando motoristas de transporte por\naplicativo, taxistas e mototaxistas.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12049/01_indicacao_sesp_vigia_mais_motorista.pdf",
+"data_ultima_atualizacao": "2026-12-01T12:21:17.208654-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
 }
 ]
