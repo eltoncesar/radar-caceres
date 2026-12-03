@@ -157327,5 +157327,41 @@
 "primeiro_autor": true,
 "autor": 76,
 "materia": 12049
+},
+{
+"id": 17879,
+"__str__": "Autoria: FRANCO VALÉRIO - Moção nº 99 de 2026",
+"link_detail_backend": "/materia/autoria/17879",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12050
+},
+{
+"id": 17880,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 734 de 2026",
+"link_detail_backend": "/materia/autoria/17880",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12051
+},
+{
+"id": 17881,
+"__str__": "Autoria: PASTORELLO - Moção nº 100 de 2026",
+"link_detail_backend": "/materia/autoria/17881",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12052
+},
+{
+"id": 17882,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Indicação nº 735 de 2026",
+"link_detail_backend": "/materia/autoria/17882",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12053
 }
 ]

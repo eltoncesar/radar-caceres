@@ -58858,7 +58858,7 @@
 [
 "Camara Municipal Caceres",
 [
-"2026-12-01T15:53:04Z",
+"2026-12-02T15:44:39Z",
 "ICP-Brasil - AC SyngularID Multipla"
 ]
 ]
@@ -58882,12 +58882,116 @@
 "polemica": false,
 "objeto": "",
 "complementar": false,
-"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e\nregimentais, vem, respeitosamente, indicar à Secretaria de Estado de Segurança\nPública (SESP-MT) a implantação e a expansão, no Município de Cáceres, do\nPrograma Vigia Mais Motorista, alcançando motoristas de transporte por\naplicativo, taxistas e mototaxistas.",
+"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e regimentais, vem, respeitosamente, indicar à Secretaria de Estado de Segurança Pública (SESP-MT) a implantação e a expansão, no Município de Cáceres, do Programa Vigia Mais Motorista, alcançando motoristas de transporte por\naplicativo, taxistas e mototaxistas.",
 "indexacao": "",
 "observacao": "",
 "resultado": "",
-"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12049/01_indicacao_sesp_vigia_mais_motorista.pdf",
-"data_ultima_atualizacao": "2026-12-01T12:21:17.208654-04:00",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12049/emissao_5f5dd2f94728e323b3fea415_oficio-interno-6--5.460-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-02T12:49:32.300220-04:00",
+"ultima_edicao": "2026-12-02T12:49:32.050653-04:00",
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12050,
+"__str__": "Moção nº 99 de 2026",
+"link_detail_backend": "/materia/12050",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-01T18:38:25Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 99,
+"ano": 2026,
+"numero_protocolo": 1258,
+"data_apresentacao": "2026-12-02",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Moção de Pesar",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12050/mocao_de_pesar_-_katia_ramos_ass.pdf",
+"data_ultima_atualizacao": "2026-12-02T07:21:13.491534-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12051,
+"__str__": "Indicação nº 734 de 2026",
+"link_detail_backend": "/materia/12051",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-02T12:40:11Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 734,
+"ano": 2026,
+"numero_protocolo": 1259,
+"data_apresentacao": "2026-12-02",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e regimentais, vem, \nrespeitosamente, indicar ao Poder Executivo Municipal a realização de reparos e melhorias na \niluminação pública da entrada de Cáceres, especialmente no trecho compreendido entre o \nconhecido “Carangueijão” até o trevo de acesso ao município, bem como o levantamento e a \ncorreção dos pontos com deficiência de iluminação nas vias próximas à BR-070",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12051/indicacao_iluminacao_entrada_caceres.pdf",
+"data_ultima_atualizacao": "2026-12-02T08:52:46.420106-04:00",
 "ultima_edicao": null,
 "tipo": 5,
 "regime_tramitacao": 4,
@@ -58896,6 +59000,80 @@
 "anexadas": [],
 "autores": [
 76
+]
+},
+{
+"id": 12052,
+"__str__": "Moção nº 100 de 2026",
+"link_detail_backend": "/materia/12052",
+"metadata": {},
+"numero": 100,
+"ano": 2026,
+"numero_protocolo": 1260,
+"data_apresentacao": "2026-12-02",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Manifesta veemente apelo ao Senado Federal para o imediato despacho, retomada da tramitação, aperfeiçoamento técnico e aprovação do Projeto de Lei nº 5651/2025, que altera o Código Penal para agravar a punição de crimes praticados contra motoristas e entregadores de aplicativo, bem como para que a futura norma receba a denominação de \"Lei Kátia Ramos\".",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12052/mo_-_2026_07_-_apelo_-_katia_ramos.pdf",
+"data_ultima_atualizacao": "2026-12-02T12:52:49.810014-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12053,
+"__str__": "Indicação nº 735 de 2026",
+"link_detail_backend": "/materia/12053",
+"metadata": {},
+"numero": 735,
+"ano": 2026,
+"numero_protocolo": 1261,
+"data_apresentacao": "2026-12-02",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Indicação a Excelentíssima Senhora Prefeita Municipal de Cáceres, com cópias à Autarquia Águas do Pantanal, solicitando que sejam adotadas as providências necessárias para a realização de manutenção na rede de esgoto localizada na Rua do Sorriso, Quadra 02, no Residencial Bem Viver, nas proximidades de um terreno pertencente à Prefeitura Municipal.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12053/indicacao_a_prefeita_municipal_de_caceres_com_copia_para_a_secretaria_de_infraestrutura_conserto_da_rede_de_esgoto_na_rua_do_sorriso_quadra_dois_fica_proximo_ao_residencial_bem_viver.pdf",
+"data_ultima_atualizacao": "2026-12-02T13:03:20.274133-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+71
 ]
 }
 ]
