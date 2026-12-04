@@ -157363,5 +157363,221 @@
 "primeiro_autor": true,
 "autor": 71,
 "materia": 12053
+},
+{
+"id": 17883,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Requerimento nº 194 de 2026",
+"link_detail_backend": "/materia/autoria/17883",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12054
+},
+{
+"id": 17884,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 736 de 2026",
+"link_detail_backend": "/materia/autoria/17884",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12055
+},
+{
+"id": 17885,
+"__str__": "Autoria: JORGE AUGUSTO - Indicação nº 737 de 2026",
+"link_detail_backend": "/materia/autoria/17885",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12056
+},
+{
+"id": 17886,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 738 de 2026",
+"link_detail_backend": "/materia/autoria/17886",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12057
+},
+{
+"id": 17887,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 739 de 2026",
+"link_detail_backend": "/materia/autoria/17887",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12058
+},
+{
+"id": 17888,
+"__str__": "Autoria: ELIS ENFERMEIRA - Requerimento nº 195 de 2026",
+"link_detail_backend": "/materia/autoria/17888",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12059
+},
+{
+"id": 17889,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 740 de 2026",
+"link_detail_backend": "/materia/autoria/17889",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12060
+},
+{
+"id": 17890,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Requerimento nº 196 de 2026",
+"link_detail_backend": "/materia/autoria/17890",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12061
+},
+{
+"id": 17891,
+"__str__": "Autoria: MAGALY - Indicação nº 741 de 2026",
+"link_detail_backend": "/materia/autoria/17891",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12062
+},
+{
+"id": 17892,
+"__str__": "Autoria: ELIS ENFERMEIRA - Indicação nº 720 de 2026",
+"link_detail_backend": "/materia/autoria/17892",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 119,
+"materia": 12015
+},
+{
+"id": 17893,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Indicação nº 720 de 2026",
+"link_detail_backend": "/materia/autoria/17893",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 71,
+"materia": 12015
+},
+{
+"id": 17894,
+"__str__": "Autoria: MARCOS RIBEIRO - Indicação nº 720 de 2026",
+"link_detail_backend": "/materia/autoria/17894",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 70,
+"materia": 12015
+},
+{
+"id": 17895,
+"__str__": "Autoria: PASTORELLO - Indicação nº 726 de 2026",
+"link_detail_backend": "/materia/autoria/17895",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 3,
+"materia": 12030
+},
+{
+"id": 17896,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Indicação nº 730 de 2026",
+"link_detail_backend": "/materia/autoria/17896",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 10,
+"materia": 12037
+},
+{
+"id": 17897,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 742 de 2026",
+"link_detail_backend": "/materia/autoria/17897",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12063
+},
+{
+"id": 17898,
+"__str__": "Autoria: FRANCO VALÉRIO - Emenda Parlamentar nº 26 de 2026",
+"link_detail_backend": "/materia/autoria/17898",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12064
+},
+{
+"id": 17899,
+"__str__": "Autoria: ISAÍAS BEZERRA - Requerimento nº 186 de 2026",
+"link_detail_backend": "/materia/autoria/17899",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 75,
+"materia": 12009
+},
+{
+"id": 17900,
+"__str__": "Autoria: ISAÍAS BEZERRA - Requerimento nº 188 de 2026",
+"link_detail_backend": "/materia/autoria/17900",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 75,
+"materia": 12026
+},
+{
+"id": 17901,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Requerimento nº 189 de 2026",
+"link_detail_backend": "/materia/autoria/17901",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 71,
+"materia": 12038
+},
+{
+"id": 17902,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Requerimento nº 189 de 2026",
+"link_detail_backend": "/materia/autoria/17902",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 9,
+"materia": 12038
+},
+{
+"id": 17903,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Requerimento nº 192 de 2026",
+"link_detail_backend": "/materia/autoria/17903",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 86,
+"materia": 12042
+},
+{
+"id": 17904,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 192 de 2026",
+"link_detail_backend": "/materia/autoria/17904",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 3,
+"materia": 12042
+},
+{
+"id": 17905,
+"__str__": "Autoria: ELIS ENFERMEIRA - Requerimento nº 193 de 2026",
+"link_detail_backend": "/materia/autoria/17905",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 119,
+"materia": 12043
+},
+{
+"id": 17906,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Requerimento nº 193 de 2026",
+"link_detail_backend": "/materia/autoria/17906",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 71,
+"materia": 12043
 }
 ]
