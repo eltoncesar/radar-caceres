@@ -59630,5 +59630,272 @@
 "autores": [
 29
 ]
+},
+{
+"id": 12065,
+"__str__": "Requerimento nº 197 de 2026",
+"link_detail_backend": "/materia/12065",
+"metadata": {},
+"numero": 197,
+"ano": 2026,
+"numero_protocolo": 1273,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Reitera integralmente os termos do Requerimento nº 102/2026 ante a resposta omissa e evasiva do Poder Executivo (Ofício nº 0987/2026-GP/PMC); exige a apresentação da base legal e técnica para a contínua publicação de atos oficiais em formato de imagem não pesquisável, requer a identificação nominal do agente público responsável pela ordem e execução dessas publicações; com a ciência inequívoca da Excelentíssima Prefeita Municipal e do Controlador Geral do Município.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12065/r_-_2026_105-_eliene_-_publicacoes_nao_rastreaveis.pdf",
+"data_ultima_atualizacao": "2026-12-04T12:12:39.600877-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12066,
+"__str__": "Requerimento nº 198 de 2026",
+"link_detail_backend": "/materia/12066",
+"metadata": {},
+"numero": 198,
+"ano": 2026,
+"numero_protocolo": 1274,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Requer à Excelentíssima Senhora Prefeita Municipal de Cáceres informações detalhadas e cópias dos processos administrativos referentes à regularidade documental, fiscalização de posturas, vigilância sanitária, exigência de Alvará de Prevenção Contra Incêndio e Pânico (APCIP), gestão de resíduos sólidos de saúde (PGRSS) e tratamento/destinação de efluentes e esgoto do Hospital Regional de Cáceres Dr. Antônio Fontes (HRAF) (sede e anexo).",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12066/r_-_2026_106-_eliene_-_alvaras_hospital_regional.pdf",
+"data_ultima_atualizacao": "2026-12-04T12:17:28.360240-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12067,
+"__str__": "Requerimento nº 199 de 2026",
+"link_detail_backend": "/materia/12067",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-04T16:24:17Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 199,
+"ano": 2026,
+"numero_protocolo": 1275,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Requer ao Poder Executivo Municipal informações e documentos referentes à aplicação de recursos públicos municipais, despesas e apoio operacional na realização do Encontro Turístico e Automotociclístico de Cáceres, realizado na SICMATUR, nos dias 4, 5 e 6 de dezembro de 2026.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12067/emissao_24cc26438ee29c67a11ddbe0_oficio-interno-5.548-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-04T12:43:34.081942-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12068,
+"__str__": "Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/12068",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-04T16:21:53Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 743,
+"ano": 2026,
+"numero_protocolo": 1276,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador Manga Rosa, mui respeitosamente, INDICA ao Poder Executivo Municipal, com encaminhamento à Secretaria Municipal de Educação e à Secretaria Municipal de Esporte e Lazer, que sejam realizados estudos e adotadas as providências necessárias para a implantação do Programa Esporte no Contraturno Escolar na rede pública municipal de ensino, com atenção especial às comunidades rurais e regiões de maior vulnerabilidade social.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12068/programa_esporte_no_contraturno_escolar_assinada.pdf",
+"data_ultima_atualizacao": "2026-12-04T12:45:37.784982-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+74
+]
+},
+{
+"id": 12069,
+"__str__": "Requerimento nº 200 de 2026",
+"link_detail_backend": "/materia/12069",
+"metadata": {},
+"numero": 200,
+"ano": 2026,
+"numero_protocolo": 1277,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Requer ao Excelentíssimo Senhor Prefeito Municipal de Cáceres informações detalhadas, laudos técnicos, vistorias e cópias de processos administrativos referentes à ruptura externa de tubulação de efluentes da Cadeia Pública, à eventual ausência de tratamento e lançamento de esgoto in natura na rede de águas pluviais com descarga no Córrego Sangradouro, bem como à fiscalização ambiental, sanitária, de drenagem, de posturas e à exigência de alvarás cabíveis.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12069/r_-_2026_107-_eliene_-_cadeia_publica.pdf",
+"data_ultima_atualizacao": "2026-12-04T12:47:52.747910-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12070,
+"__str__": "Indicação nº 744 de 2026",
+"link_detail_backend": "/materia/12070",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-04T16:55:29Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 744,
+"ano": 2026,
+"numero_protocolo": 1278,
+"data_apresentacao": "2026-12-04",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Indica ao Excelentíssimo Senhor Prefeito Municipal que sejam adotadas as providências necessárias para denominar a Unidade Básica de Saúde (UBS) do bairro Jardim Guanabara com o nome de Lisvaldo Dias da Silva, em reconhecimento à sua trajetória de dedicação à comunidade, aos relevantes serviços prestados e ao exemplo de servidor público comprometido, solidário e sempre disposto a ajudar o próximo.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12070/indicacao_nomeacao_ubs_guanabara.pdf",
+"data_ultima_atualizacao": "2026-12-04T13:03:07.035776-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
 }
 ]

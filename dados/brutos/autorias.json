@@ -157579,5 +157579,59 @@
 "primeiro_autor": false,
 "autor": 71,
 "materia": 12043
+},
+{
+"id": 17907,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 197 de 2026",
+"link_detail_backend": "/materia/autoria/17907",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12065
+},
+{
+"id": 17908,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 198 de 2026",
+"link_detail_backend": "/materia/autoria/17908",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12066
+},
+{
+"id": 17909,
+"__str__": "Autoria: ELIS ENFERMEIRA - Requerimento nº 199 de 2026",
+"link_detail_backend": "/materia/autoria/17909",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12067
+},
+{
+"id": 17910,
+"__str__": "Autoria: MANGA ROSA - Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/autoria/17910",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12068
+},
+{
+"id": 17911,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 200 de 2026",
+"link_detail_backend": "/materia/autoria/17911",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12069
+},
+{
+"id": 17912,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 744 de 2026",
+"link_detail_backend": "/materia/autoria/17912",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12070
 }
 ]
