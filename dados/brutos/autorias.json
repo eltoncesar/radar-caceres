@@ -157633,5 +157633,50 @@
 "primeiro_autor": true,
 "autor": 1,
 "materia": 12070
+},
+{
+"id": 17913,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 101 de 2026",
+"link_detail_backend": "/materia/autoria/17913",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12071
+},
+{
+"id": 17914,
+"__str__": "Autoria: PASTORELLO - Projeto de Lei nº 45 de 2026",
+"link_detail_backend": "/materia/autoria/17914",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12072
+},
+{
+"id": 17915,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 745 de 2026",
+"link_detail_backend": "/materia/autoria/17915",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12073
+},
+{
+"id": 17916,
+"__str__": "Autoria: MANGA ROSA - Indicação nº 746 de 2026",
+"link_detail_backend": "/materia/autoria/17916",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12074
+},
+{
+"id": 17917,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Requerimento nº 201 de 2026",
+"link_detail_backend": "/materia/autoria/17917",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12075
 }
 ]
