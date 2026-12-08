@@ -157678,5 +157678,122 @@
 "primeiro_autor": true,
 "autor": 9,
 "materia": 12075
+},
+{
+"id": 17918,
+"__str__": "Autoria: FRANCO VALÉRIO - Moção nº 98 de 2026",
+"link_detail_backend": "/materia/autoria/17918",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 29,
+"materia": 12048
+},
+{
+"id": 17919,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Indicação nº 740 de 2026",
+"link_detail_backend": "/materia/autoria/17919",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 10,
+"materia": 12060
+},
+{
+"id": 17920,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/autoria/17920",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 9,
+"materia": 12068
+},
+{
+"id": 17921,
+"__str__": "Autoria: PASTORELLO - Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/autoria/17921",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 3,
+"materia": 12068
+},
+{
+"id": 17922,
+"__str__": "Autoria: RUBENS MACEDO - Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/autoria/17922",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 12,
+"materia": 12068
+},
+{
+"id": 17923,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 743 de 2026",
+"link_detail_backend": "/materia/autoria/17923",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 1,
+"materia": 12068
+},
+{
+"id": 17924,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Indicação nº 746 de 2026",
+"link_detail_backend": "/materia/autoria/17924",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 9,
+"materia": 12074
+},
+{
+"id": 17925,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Indicação nº 746 de 2026",
+"link_detail_backend": "/materia/autoria/17925",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 86,
+"materia": 12074
+},
+{
+"id": 17926,
+"__str__": "Autoria: ISAÍAS BEZERRA - Requerimento nº 196 de 2026",
+"link_detail_backend": "/materia/autoria/17926",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 75,
+"materia": 12061
+},
+{
+"id": 17927,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 102 de 2026",
+"link_detail_backend": "/materia/autoria/17927",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12076
+},
+{
+"id": 17928,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 103 de 2026",
+"link_detail_backend": "/materia/autoria/17928",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12077
+},
+{
+"id": 17929,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 747 de 2026",
+"link_detail_backend": "/materia/autoria/17929",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12078
+},
+{
+"id": 17930,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 748 de 2026",
+"link_detail_backend": "/materia/autoria/17930",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12079
 }
 ]

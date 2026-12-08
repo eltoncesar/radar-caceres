@@ -57566,5 +57566,125 @@
 "metadata": {},
 "sessao_plenaria": 666,
 "parlamentar": 30
+},
+{
+"id": 12063,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: PASTORELLO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 1
+},
+{
+"id": 12064,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: VALDENÍRIA",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 2
+},
+{
+"id": 12065,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: RUBENS MACEDO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 5
+},
+{
+"id": 12066,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: PROFESSOR DOMINGOS",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 10
+},
+{
+"id": 12067,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: JERÔNIMO GONÇALVES",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 11
+},
+{
+"id": 12068,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: JORGE AUGUSTO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 45
+},
+{
+"id": 12069,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: ELIS ENFERMEIRA",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 46
+},
+{
+"id": 12070,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: MAGALY",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 47
+},
+{
+"id": 12071,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: FRANCO VALÉRIO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 17
+},
+{
+"id": 12072,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: MARCOS RIBEIRO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 20
+},
+{
+"id": 12073,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: FLÁVIO NEGAÇÃO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 21
+},
+{
+"id": 12074,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: MANGA ROSA",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 25
+},
+{
+"id": 12075,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: ISAÍAS BEZERRA",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 26
+},
+{
+"id": 12076,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: PASTOR JÚNIOR",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 27
+},
+{
+"id": 12077,
+"__str__": "Sessão: 87ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura Parlamentar: PACHECO CABELEIREIRO",
+"link_detail_backend": "",
+"metadata": {},
+"sessao_plenaria": 667,
+"parlamentar": 30
 }
 ]

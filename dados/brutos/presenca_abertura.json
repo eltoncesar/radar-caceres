@@ -63817,5 +63817,140 @@
 "data_sessao": null,
 "sessao_plenaria": 666,
 "parlamentar": 30
+},
+{
+"id": 11370,
+"__str__": "SessaoPlenariaPresenca object (11370)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 1
+},
+{
+"id": 11371,
+"__str__": "SessaoPlenariaPresenca object (11371)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 2
+},
+{
+"id": 11372,
+"__str__": "SessaoPlenariaPresenca object (11372)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 5
+},
+{
+"id": 11373,
+"__str__": "SessaoPlenariaPresenca object (11373)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 10
+},
+{
+"id": 11374,
+"__str__": "SessaoPlenariaPresenca object (11374)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 11
+},
+{
+"id": 11375,
+"__str__": "SessaoPlenariaPresenca object (11375)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 45
+},
+{
+"id": 11376,
+"__str__": "SessaoPlenariaPresenca object (11376)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 46
+},
+{
+"id": 11377,
+"__str__": "SessaoPlenariaPresenca object (11377)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 47
+},
+{
+"id": 11378,
+"__str__": "SessaoPlenariaPresenca object (11378)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 17
+},
+{
+"id": 11379,
+"__str__": "SessaoPlenariaPresenca object (11379)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 20
+},
+{
+"id": 11380,
+"__str__": "SessaoPlenariaPresenca object (11380)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 21
+},
+{
+"id": 11381,
+"__str__": "SessaoPlenariaPresenca object (11381)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 25
+},
+{
+"id": 11382,
+"__str__": "SessaoPlenariaPresenca object (11382)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 26
+},
+{
+"id": 11383,
+"__str__": "SessaoPlenariaPresenca object (11383)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 27
+},
+{
+"id": 11384,
+"__str__": "SessaoPlenariaPresenca object (11384)",
+"link_detail_backend": "",
+"metadata": {},
+"data_sessao": null,
+"sessao_plenaria": 667,
+"parlamentar": 30
 }
 ]
