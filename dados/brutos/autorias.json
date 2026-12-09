@@ -157795,5 +157795,68 @@
 "primeiro_autor": true,
 "autor": 1,
 "materia": 12079
+},
+{
+"id": 17931,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 749 de 2026",
+"link_detail_backend": "/materia/autoria/17931",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12080
+},
+{
+"id": 17932,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Moção nº 104 de 2026",
+"link_detail_backend": "/materia/autoria/17932",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12081
+},
+{
+"id": 17933,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Moção nº 105 de 2026",
+"link_detail_backend": "/materia/autoria/17933",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12082
+},
+{
+"id": 17934,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Indicação nº 750 de 2026",
+"link_detail_backend": "/materia/autoria/17934",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12083
+},
+{
+"id": 17935,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Indicação nº 751 de 2026",
+"link_detail_backend": "/materia/autoria/17935",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12084
+},
+{
+"id": 17936,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Requerimento nº 202 de 2026",
+"link_detail_backend": "/materia/autoria/17936",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12085
+},
+{
+"id": 17937,
+"__str__": "Autoria: VALDENÍRIA - Indicação nº 752 de 2026",
+"link_detail_backend": "/materia/autoria/17937",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12086
 }
 ]
