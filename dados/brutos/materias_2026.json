@@ -45180,7 +45180,7 @@
 "observacao": "Protocolo 1.119/2026 - 1Doc",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/11762/projeto_de_lei_n_33__de_31_de_agosto_de_2026.pdf",
-"data_ultima_atualizacao": "2026-11-11T11:53:47.476481-04:00",
+"data_ultima_atualizacao": "2026-12-10T12:18:34.537042-04:00",
 "ultima_edicao": "2026-11-11T11:53:47.324241-04:00",
 "tipo": 14,
 "regime_tramitacao": 4,
@@ -60160,18 +60160,7 @@
 "link_detail_backend": "/materia/12076",
 "metadata": {
 "signs": {
-"texto_original": {
-"admin": [],
-"autores": [
-[
-"Camara Municipal Caceres",
-[
-"2026-12-08T14:38:43Z",
-"ICP-Brasil - AC SyngularID Multipla"
-]
-]
-]
-}
+"texto_original": {}
 }
 },
 "numero": 102,
@@ -60194,9 +60183,9 @@
 "indexacao": "",
 "observacao": "",
 "resultado": "",
-"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12076/emissao_816b70f2925a03645dc12545_oficio-interno-5.588-2026_assinado_versaoimpressao.pdf",
-"data_ultima_atualizacao": "2026-12-08T11:04:17.671719-04:00",
-"ultima_edicao": null,
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12076/alunos_destaques_2026.pdf",
+"data_ultima_atualizacao": "2026-12-10T09:01:44.605607-04:00",
+"ultima_edicao": "2026-12-10T09:01:44.451294-04:00",
 "tipo": 6,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -60218,7 +60207,7 @@
 [
 "Camara Municipal Caceres",
 [
-"2026-12-08T14:41:45Z",
+"2026-12-10T12:12:57Z",
 "ICP-Brasil - AC SyngularID Multipla"
 ]
 ]
@@ -60246,9 +60235,9 @@
 "indexacao": "",
 "observacao": "",
 "resultado": "",
-"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12077/emissao_b742e1c4f1d04e9e71850d70_oficio-interno-5.589-2026_assinado_versaoimpressao.pdf",
-"data_ultima_atualizacao": "2026-12-08T11:50:57.182675-04:00",
-"ultima_edicao": null,
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12077/professores_destaques_2026.pdf",
+"data_ultima_atualizacao": "2026-12-10T08:53:47.780835-04:00",
+"ultima_edicao": "2026-12-10T08:53:47.557425-04:00",
 "tipo": 6,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -60440,8 +60429,8 @@
 "observacao": "",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12081/mocao_de_aplausos_para_associacao_fer_kan_kan_karate_shotokan.pdf",
-"data_ultima_atualizacao": "2026-12-09T09:06:53.339554-04:00",
-"ultima_edicao": null,
+"data_ultima_atualizacao": "2026-12-10T07:45:30.676359-04:00",
+"ultima_edicao": "2026-12-10T07:45:29.962789-04:00",
 "tipo": 6,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -60583,13 +60572,13 @@
 "polemica": false,
 "objeto": "",
 "complementar": false,
-"ementa": "Requerimento à Prefeita Municipal de Cáceres com cópia à Secretaria Municipal de Turismo e Meio Ambiente, solicitando informações e documentos relativos à organização e a realização dos eventos da SICMATUR, ocorrido entre os dias 4 e 6 de dezembro de 2026.",
+"ementa": "Requerimento à Prefeita Municipal de Cáceres com cópia à Secretaria Municipal de Turismo e Meio Ambiente, solicitando informações e documentos relativos à organização e a realização dos eventos da SICMATUR, ocorrido no 2º Encontro Turístico e Automotociclístico em Cáceres-MT, entre os dias 4 a 6 de dezembro de 2026.",
 "indexacao": "",
 "observacao": "",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12085/requerimento_para_prefeitura_com_copia_secretaria_turismo_e_meio_ambiente.pdf",
-"data_ultima_atualizacao": "2026-12-09T12:15:31.147561-04:00",
-"ultima_edicao": null,
+"data_ultima_atualizacao": "2026-12-10T07:51:20.125191-04:00",
+"ultima_edicao": "2026-12-10T07:51:18.529794-04:00",
 "tipo": 4,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -60649,6 +60638,266 @@
 "anexadas": [],
 "autores": [
 1
+]
+},
+{
+"id": 12087,
+"__str__": "Indicação nº 753 de 2026",
+"link_detail_backend": "/materia/12087",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-09T17:02:06Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 753,
+"ano": 2026,
+"numero_protocolo": 1295,
+"data_apresentacao": "2026-12-10",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador que abaixo subscreve, no uso de suas atribuições legais e regimentais, submete à apreciação da Mesa Diretora e, após ouvido o Plenário, solicita que seja encaminhado expediente ao Excelentíssimo Senhor Deputado Estadual Alberto Machado (Beto Dois a Um), com a seguinte proposição:\nINDICO ao Excelentíssimo Senhor Deputado Estadual Alberto Machado (Beto Dois a Um) que interceda junto aos órgãos competentes para viabilizar recursos financeiros, por meio de Emenda Parlamentar ou de outras fontes de financiamento dos Governos Estadual e Federal, destinados à IMPLANTAÇÃO DE UMA FARINHEIRA COMUNITÁRIA NO DISTRITO DE VILA APARECIDA, MUNICÍPIO DE CÁCERES-MT, visando fortalecer a agricultura familiar, incentivar a produção de farinha de mandioca e promover a geração de emprego e renda para as famílias da comunidade.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12087/iluminacao_de_farinheira.pdf",
+"data_ultima_atualizacao": "2026-12-10T08:06:31.670748-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+10
+]
+},
+{
+"id": 12088,
+"__str__": "Indicação nº 754 de 2026",
+"link_detail_backend": "/materia/12088",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-10T15:28:25Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 754,
+"ano": 2026,
+"numero_protocolo": 1296,
+"data_apresentacao": "2026-12-10",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Assunto: Solicita a instalação de placas de \nidentificação nos assentamentos rurais do \nMunicípio de Cáceres-MT",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12088/indica_instalacao_de_placas_de_identificacao_nos_assentamentos_rurais.pdf",
+"data_ultima_atualizacao": "2026-12-10T11:55:40.975799-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12089,
+"__str__": "Indicação nº 755 de 2026",
+"link_detail_backend": "/materia/12089",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-10T15:36:27Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 755,
+"ano": 2026,
+"numero_protocolo": 1297,
+"data_apresentacao": "2026-12-10",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Assunto: Indica à Secretaria Municipal de Obras a \nrealização de adequações no sistema de \ndrenagem pluvial da Rua Santo André, no Bairro \nCavalhada II, no Município de Cáceres-MT.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12089/indica_drenagem_pluvial_da_rua_santo_andre_no_bairro_cavalhada.pdf",
+"data_ultima_atualizacao": "2026-12-10T11:59:23.735489-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12090,
+"__str__": "Indicação nº 756 de 2026",
+"link_detail_backend": "/materia/12090",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-10T16:29:42Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 756,
+"ano": 2026,
+"numero_protocolo": 1298,
+"data_apresentacao": "2026-12-10",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e regimentais,\nvem, respeitosamente, indicar ao Poder Executivo Municipal, com cópia à Secretaria\nMunicipal de Planejamento (SEPLAN), que seja elaborado projeto técnico para a\nimplantação de uma pista de caminhada na Avenida Tancredo Neves, com início em\nfrente à Igreja Assembleia de Deus e seguindo até o Aeroporto Municipal, visando à\ncaptação de recursos por meio de emenda parlamentar para a execução da obra",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12090/indicacao_que_seja_elaborado_projeto_tecnico_para_a_implantacao_de_uma_pista_de_caminhada_na_avenida_tancredo_neves_com_inicio_em_frente_a_igreja_assembleia_de_deus_e_seguindo_ate_o_a.pdf",
+"data_ultima_atualizacao": "2026-12-10T12:38:18.028515-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12091,
+"__str__": "Indicação nº 757 de 2026",
+"link_detail_backend": "/materia/12091",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-10T16:43:40Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 757,
+"ano": 2026,
+"numero_protocolo": 1299,
+"data_apresentacao": "2026-12-10",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador Pastor Júnior, no uso de suas atribuições legais e regimentais,\nvem, respeitosamente, indicar ao Poder Executivo Municipal, com cópia à Secretaria\nMunicipal competente, que sejam adotadas as providências necessárias para a\nrealização da reforma e revitalização da Praça do Bairro Jardim Aeroporto,\ncontemplando a pintura da quadra poliesportiva e demais melhorias na estrutura do\nespaço público.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12091/indicacao_reforma_e_revitalizacao_da_praca_do_bairro_jardim_aeroporto.pdf",
+"data_ultima_atualizacao": "2026-12-10T12:54:05.375662-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
 ]
 }
 ]

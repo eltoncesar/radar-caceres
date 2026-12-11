@@ -157858,5 +157858,50 @@
 "primeiro_autor": true,
 "autor": 1,
 "materia": 12086
+},
+{
+"id": 17938,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Indicação nº 753 de 2026",
+"link_detail_backend": "/materia/autoria/17938",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12087
+},
+{
+"id": 17939,
+"__str__": "Autoria: MARCOS RIBEIRO - Indicação nº 754 de 2026",
+"link_detail_backend": "/materia/autoria/17939",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12088
+},
+{
+"id": 17940,
+"__str__": "Autoria: MARCOS RIBEIRO - Indicação nº 755 de 2026",
+"link_detail_backend": "/materia/autoria/17940",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12089
+},
+{
+"id": 17941,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 756 de 2026",
+"link_detail_backend": "/materia/autoria/17941",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12090
+},
+{
+"id": 17942,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 757 de 2026",
+"link_detail_backend": "/materia/autoria/17942",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12091
 }
 ]
