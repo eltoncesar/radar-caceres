@@ -60899,5 +60899,702 @@
 "autores": [
 76
 ]
+},
+{
+"id": 12092,
+"__str__": "Indicação nº 758 de 2026",
+"link_detail_backend": "/materia/12092",
+"metadata": {},
+"numero": 758,
+"ano": 2026,
+"numero_protocolo": 1300,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica à Mesa Diretora da Câmara Municipal de Cáceres a realização de estudos e a adoção das providências necessárias à implantação de um cursinho preparatório gratuito para o ENEM e vestibulares, por intermédio da Escola do Legislativo ‘Vereador Ênio Maldonado’, destinado prioritariamente aos estudantes da rede pública de ensino e às pessoas em situação de vulnerabilidade socioeconômica.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12092/emissao_04ea2c99a065fc03999c9141_oficio-interno-5.648-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-11T09:49:04.540822-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12093,
+"__str__": "Indicação nº 759 de 2026",
+"link_detail_backend": "/materia/12093",
+"metadata": {},
+"numero": 759,
+"ano": 2026,
+"numero_protocolo": 1301,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica ao Poder Executivo Municipal a realização de estudos técnicos e a adoção de providências para implantação de faixa longitudinal exclusiva destinada à circulação de pedestres na Rua Costa Marques, especialmente nas proximidades do cruzamento com a Rua Comandante Balduíno, bem como a identificação de outros trechos da referida via que apresentem ausência ou insuficiência de passeio público adequado, visando garantir a acessibilidade, a mobilidade urbana e a segurança viária.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12093/emissao_04596e9505e4bc49798854fc_oficio-interno-1--5.648-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-11T09:52:11.651228-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12094,
+"__str__": "Moção nº 106 de 2026",
+"link_detail_backend": "/materia/12094",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T11:26:19Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 106,
+"ano": 2026,
+"numero_protocolo": 1302,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Moção de Aplausos à atleta Izadora Anthonella Mendes Varella, em reconhecimento à sua destacada trajetória esportiva no handebol feminino, às conquistas obtidas em competições municipais, regionais, estaduais e interestaduais, bem como às convocações para integrar a Seleção Mato-Grossense de Handebol nas categorias Cadete e Juvenil Feminino, contribuindo para a valorização do esporte e a projeção do Município de Cáceres no cenário esportivo estadual e nacional.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12094/mocao_de_aplausos_-_izadora_anthonella_-_handebol_1_ass.pdf",
+"data_ultima_atualizacao": "2026-12-11T09:55:23.635113-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12095,
+"__str__": "Indicação nº 760 de 2026",
+"link_detail_backend": "/materia/12095",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T11:53:23Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 760,
+"ano": 2026,
+"numero_protocolo": 1303,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica ao Poder Executivo Municipal, por intermédio da Prefeita Municipal Antônia Eliene Liberato Dias, com cópia à Secretaria Municipal de Obras, a necessidade urgente de limpeza e desobstrução dos canais de drenagem dos bairros do Município de Cáceres, especialmente em razão do período chuvoso.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12095/indicacao_11-12-2026_limpeza_bueiros.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:00:00.656269-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+121
+]
+},
+{
+"id": 12096,
+"__str__": "Indicação nº 761 de 2026",
+"link_detail_backend": "/materia/12096",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T13:14:32Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 761,
+"ano": 2026,
+"numero_protocolo": 1304,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica ao Poder Executivo Municipal, por intermédio da Prefeita Municipal Antônia Eliene Liberato Dias, com cópia às Secretarias Municipais competentes, a disponibilização de transporte gratuito, mediante calendário de atendimento aos bairros e distritos do Município de Cáceres, para visitação à decoração e iluminação natalina.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12096/indicacao_11-12-2026_-_onibus_natal.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:03:19.931048-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+121
+]
+},
+{
+"id": 12097,
+"__str__": "Moção nº 107 de 2026",
+"link_detail_backend": "/materia/12097",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T11:29:51Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 107,
+"ano": 2026,
+"numero_protocolo": 1305,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Moção de Aplausos ao Centro Cultural Desportivo Capoeira NUANG e ao contramestre Landerson Roberto Chaves de França, em reconhecimento aos relevantes serviços prestados à preservação e valorização da capoeira, à promoção da cultura afro-brasileira, à inclusão social, à formação cidadã e ao desenvolvimento esportivo no Município de Cáceres.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12097/mocao_de_aplausos_-_nuang_1_ass.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:10:50.210362-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12098,
+"__str__": "Indicação nº 762 de 2026",
+"link_detail_backend": "/materia/12098",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T14:10:47Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 762,
+"ano": 2026,
+"numero_protocolo": 1306,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica à Excelentíssima Prefeita Municipal, Senhora Antônia Eliene Liberato Dias, a implantação e ampliação da iluminação pública no entorno do campo de futebol e nas imediações da Escola Municipal do Distrito de Santo Antônio do Caramujo, neste Município de Cáceres-MT”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12098/emissao_7fbaad45922599d96cfe3ef5_oficio-interno-40--3.032-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:26:47.763411-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+120
+]
+},
+{
+"id": 12099,
+"__str__": "Requerimento nº 203 de 2026",
+"link_detail_backend": "/materia/12099",
+"metadata": {},
+"numero": 203,
+"ano": 2026,
+"numero_protocolo": 1307,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Requer ao Poder Executivo Municipal informações, cópia integral de processos administrativos e comprovação cronológica auditável (protocolos, trilhas eletrônicas, assinaturas digitais, registros em livro próprio e publicações oficiais) acerca de todos os atos municipais relacionados ao loteamento denominado \"Residencial Cidade Jardim\" (Cidade Jardim Cáceres Empreendimentos Imobiliários SPE Ltda. / Brasil Terrenos / antiga Buriti Empreendimentos — Matrícula nº 55.421), a fim de verificar a data exata de sua prática e sua conformidade com o Plano Diretor Participativo (Lei nº 3.301/2024).",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12099/r_-_2026_108-_eliene_-_cidade_jardim.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:51:00.708933-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12100,
+"__str__": "Projeto de Lei nº 46 de 2026",
+"link_detail_backend": "/materia/12100",
+"metadata": {},
+"numero": 46,
+"ano": 2026,
+"numero_protocolo": 1308,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Dispõe sobre a obrigatoriedade de constar cláusula expressa de advertência e ciência acerca da proibição do uso de fogos de artifício e artefatos pirotécnicos com efeito sonoro ruidoso nos alvarás, licenças e autorizações para realização de eventos no Município de Cáceres-MT, nos termos da Lei Municipal nº 3.028, de 18 de fevereiro de 2022, e dá outras providências.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12100/pl_-_2026_16_-_advetencia_fogos_e_licencas.pdf",
+"data_ultima_atualizacao": "2026-12-11T10:57:08.219240-04:00",
+"ultima_edicao": null,
+"tipo": 1,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12101,
+"__str__": "Projeto de Lei nº 47 de 2026",
+"link_detail_backend": "/materia/12101",
+"metadata": {},
+"numero": 47,
+"ano": 2026,
+"numero_protocolo": 1309,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Institui a Política Municipal de Promoção da Empregabilidade e Inclusão Produtiva da Pessoa com Transtorno do Espectro Autista (TEA), com atenção prioritária à mulher com TEA, no âmbito do Município de Cáceres-MT, e dá outras providências.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12101/pl_-_2026_15_-_politica_de_emprego_para_tea.pdf",
+"data_ultima_atualizacao": "2026-12-11T11:13:16.596083-04:00",
+"ultima_edicao": null,
+"tipo": 1,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12102,
+"__str__": "Projeto de Lei Complementar (Executivo) nº 13 de 2026",
+"link_detail_backend": "/materia/12102",
+"metadata": {},
+"numero": 13,
+"ano": 2026,
+"numero_protocolo": 1310,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "E",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Altera a Lei Complementar nº 207, de 21 de junho de 2023, que institui o Código Ambiental Municipal, para dispor sobre a metodologia de cálculo das Taxas de Licenciamento Ambiental e a instituição de Taxas de Serviços Ambientais e Administrativos, e dá outras providências.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12102/projeto_de_lei_complementar_no_13_de_07_de_dezembro_de_2026.pdf",
+"data_ultima_atualizacao": "2026-12-11T11:49:36.984647-04:00",
+"ultima_edicao": "2026-12-11T11:44:50.972787-04:00",
+"tipo": 15,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+79
+]
+},
+{
+"id": 12103,
+"__str__": "Projeto de Lei nº 48 de 2026",
+"link_detail_backend": "/materia/12103",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T15:51:16Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 48,
+"ano": 2026,
+"numero_protocolo": 1311,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Dispõe sobre a instituição de diretrizes de acessibilidade\ne inclusão das pessoas com deficiência nos eventos\npúblicos realizados, promovidos ou apoiados pelo\nMunicípio de Cáceres-MT, e dá outras providências.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12103/assinado_pcd.pdf",
+"data_ultima_atualizacao": "2026-12-11T12:06:30.474693-04:00",
+"ultima_edicao": null,
+"tipo": 1,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12104,
+"__str__": "Requerimento nº 204 de 2026",
+"link_detail_backend": "/materia/12104",
+"metadata": {},
+"numero": 204,
+"ano": 2026,
+"numero_protocolo": 1312,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Requer informações e cópia integral do procedimento administrativo referente à implantação da Tarifa Social de Água e Esgoto (Lei Federal nº 14.898/2024), incluindo estudos de impacto orçamentário-financeiro, indicação de fonte de custeio, comunicações com a ARISMT e ANA, pareceres técnicos e jurídicos, atas de reunião e justificativa legal para a exigência de documento do imóvel reconhecido em cartório.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12104/r_-_2026_109-_eliene_-_tarifa_social_lei_14.898.pdf",
+"data_ultima_atualizacao": "2026-12-11T12:16:17.187093-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12105,
+"__str__": "Moção nº 108 de 2026",
+"link_detail_backend": "/materia/12105",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-11T16:10:52Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 108,
+"ano": 2026,
+"numero_protocolo": 1313,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "A Vereadora que esta subscreve, solicita à nobre\nMesa, consultado o Augusto e Soberano Plenário,\nna forma regimental, vem através desta manifestar\nsua solidariedade e encaminhar a presente\nMOÇÃO DE PESAR à família, pelo falecimento\nde Etamir de França.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12105/emissao_acc28db95fd53e831a1a5f7b_oficio-interno-5.676-2026_assinado_versaoimpressao_1.pdf",
+"data_ultima_atualizacao": "2026-12-11T12:19:34.439409-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12106,
+"__str__": "Indicação nº 763 de 2026",
+"link_detail_backend": "/materia/12106",
+"metadata": {},
+"numero": 763,
+"ano": 2026,
+"numero_protocolo": 1314,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Propõe ao Poder Executivo Municipal a implantação de sistema institucional de mobilidade por aplicativo para gestão, compartilhamento e otimização da frota oficial e locada de veículos administrativos do Município de Cáceres - CáceresMOBI, nos moldes dos sistemas SorriMobi e MT Mobi.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12106/i_-_2026_58_-_eliene_-_caceresmobi.pdf",
+"data_ultima_atualizacao": "2026-12-11T12:24:20.496508-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+3
+]
+},
+{
+"id": 12107,
+"__str__": "Projeto de Lei (Executivo) nº 39 de 2026",
+"link_detail_backend": "/materia/12107",
+"metadata": {},
+"numero": 39,
+"ano": 2026,
+"numero_protocolo": 1315,
+"data_apresentacao": "2026-12-11",
+"tipo_apresentacao": "E",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Dispõe sobre autorização para firmar Termo de Convênio com a Associação de Ajuda aos Animais de Cáceres – AAAC e sobre a abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Meio Ambiente e Desenvolvimento Econômico, para aquisição de materiais destinados à estruturação do Centro de Proteção Animal de Cáceres – CPA/AAAC, e dá outras providências.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12107/projeto_de_lei_n_39_de_11_de_dezembro_de_2026.pdf",
+"data_ultima_atualizacao": "2026-12-11T13:54:47.030797-04:00",
+"ultima_edicao": "2026-12-11T13:53:19.759347-04:00",
+"tipo": 14,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+79
+]
 }
 ]

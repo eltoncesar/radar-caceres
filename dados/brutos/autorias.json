@@ -157903,5 +157903,149 @@
 "primeiro_autor": true,
 "autor": 76,
 "materia": 12091
+},
+{
+"id": 17943,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 758 de 2026",
+"link_detail_backend": "/materia/autoria/17943",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12092
+},
+{
+"id": 17944,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 759 de 2026",
+"link_detail_backend": "/materia/autoria/17944",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12093
+},
+{
+"id": 17945,
+"__str__": "Autoria: FRANCO VALÉRIO - Moção nº 106 de 2026",
+"link_detail_backend": "/materia/autoria/17945",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12094
+},
+{
+"id": 17946,
+"__str__": "Autoria: JORGE AUGUSTO - Indicação nº 760 de 2026",
+"link_detail_backend": "/materia/autoria/17946",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12095
+},
+{
+"id": 17947,
+"__str__": "Autoria: JORGE AUGUSTO - Indicação nº 761 de 2026",
+"link_detail_backend": "/materia/autoria/17947",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12096
+},
+{
+"id": 17948,
+"__str__": "Autoria: FRANCO VALÉRIO - Moção nº 107 de 2026",
+"link_detail_backend": "/materia/autoria/17948",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12097
+},
+{
+"id": 17949,
+"__str__": "Autoria: MAGALY - Indicação nº 762 de 2026",
+"link_detail_backend": "/materia/autoria/17949",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12098
+},
+{
+"id": 17950,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 203 de 2026",
+"link_detail_backend": "/materia/autoria/17950",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12099
+},
+{
+"id": 17951,
+"__str__": "Autoria: PASTORELLO - Projeto de Lei nº 46 de 2026",
+"link_detail_backend": "/materia/autoria/17951",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12100
+},
+{
+"id": 17952,
+"__str__": "Autoria: PASTORELLO - Projeto de Lei nº 47 de 2026",
+"link_detail_backend": "/materia/autoria/17952",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12101
+},
+{
+"id": 17953,
+"__str__": "Autoria: Antônia Eliene Liberato Dias - Prefeita - Projeto de Lei Complementar (Executivo) nº 13 de 2026",
+"link_detail_backend": "/materia/autoria/17953",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 79,
+"materia": 12102
+},
+{
+"id": 17954,
+"__str__": "Autoria: ELIS ENFERMEIRA - Projeto de Lei nº 48 de 2026",
+"link_detail_backend": "/materia/autoria/17954",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12103
+},
+{
+"id": 17955,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 204 de 2026",
+"link_detail_backend": "/materia/autoria/17955",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12104
+},
+{
+"id": 17956,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 108 de 2026",
+"link_detail_backend": "/materia/autoria/17956",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12105
+},
+{
+"id": 17957,
+"__str__": "Autoria: PASTORELLO - Indicação nº 763 de 2026",
+"link_detail_backend": "/materia/autoria/17957",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12106
+},
+{
+"id": 17958,
+"__str__": "Autoria: Antônia Eliene Liberato Dias - Prefeita - Projeto de Lei (Executivo) nº 39 de 2026",
+"link_detail_backend": "/materia/autoria/17958",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 79,
+"materia": 12107
 }
 ]

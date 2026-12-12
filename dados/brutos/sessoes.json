@@ -4198,5 +4198,33 @@
 "sessao_legislativa": 12,
 "legislatura": 3,
 "correspondencias": []
+},
+{
+"id": 669,
+"__str__": "88ª Ordinária da 2ª Sessão Legislativa da 20ª Legislatura",
+"link_detail_backend": "/sessao/669",
+"metadata": {},
+"cod_andamento_sessao": null,
+"painel_aberto": false,
+"data_inicio": "2026-12-14",
+"hora_inicio": "08:00",
+"hora_fim": "",
+"numero": 88,
+"data_fim": "2026-12-14",
+"url_audio": "",
+"url_video": "",
+"upload_pauta": null,
+"upload_ata": null,
+"upload_anexo": null,
+"iniciada": false,
+"finalizada": false,
+"interativa": false,
+"tema_solene": "",
+"data_ultima_atualizacao": "2026-12-11T09:40:32.344769-04:00",
+"publicar_pauta": true,
+"tipo": 1,
+"sessao_legislativa": 12,
+"legislatura": 3,
+"correspondencias": []
 }
 ]
