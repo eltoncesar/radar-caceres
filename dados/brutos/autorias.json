@@ -158047,5 +158047,32 @@
 "primeiro_autor": true,
 "autor": 79,
 "materia": 12107
+},
+{
+"id": 17959,
+"__str__": "Autoria: FRANCO VALÉRIO - Moção nº 109 de 2026",
+"link_detail_backend": "/materia/autoria/17959",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12108
+},
+{
+"id": 17960,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 110 de 2026",
+"link_detail_backend": "/materia/autoria/17960",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12109
+},
+{
+"id": 17961,
+"__str__": "Autoria: ELIS ENFERMEIRA - Requerimento nº 205 de 2026",
+"link_detail_backend": "/materia/autoria/17961",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12110
 }
 ]

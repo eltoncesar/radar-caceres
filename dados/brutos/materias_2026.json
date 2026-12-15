@@ -59982,11 +59982,11 @@
 "complementar": false,
 "ementa": "Dispõe sobre a transmissão ao vivo, pela internet, das sessões públicas de licitação realizadas pelos órgãos e entidades da Administração Pública Municipal de Cáceres e dá outras providências.",
 "indexacao": "",
-"observacao": "",
+"observacao": "Ofício Interno 5.554/2026 - 1Doc",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12072/pl_-_2026_14_-_transmissao_licitacoes.pdf",
-"data_ultima_atualizacao": "2026-12-07T11:50:06.670159-04:00",
-"ultima_edicao": "2026-12-07T11:50:06.387923-04:00",
+"data_ultima_atualizacao": "2026-12-14T12:53:29.409661-04:00",
+"ultima_edicao": "2026-12-14T12:52:56.152692-04:00",
 "tipo": 1,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -61317,7 +61317,7 @@
 "ano": 2026,
 "numero_protocolo": 1309,
 "data_apresentacao": "2026-12-11",
-"tipo_apresentacao": "",
+"tipo_apresentacao": "E",
 "data_publicacao": null,
 "numero_origem_externa": "",
 "ano_origem_externa": null,
@@ -61331,11 +61331,11 @@
 "complementar": false,
 "ementa": "Institui a Política Municipal de Promoção da Empregabilidade e Inclusão Produtiva da Pessoa com Transtorno do Espectro Autista (TEA), com atenção prioritária à mulher com TEA, no âmbito do Município de Cáceres-MT, e dá outras providências.",
 "indexacao": "",
-"observacao": "",
+"observacao": "Ofício Interno 5.669/2026 - 1Doc",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12101/pl_-_2026_15_-_politica_de_emprego_para_tea.pdf",
-"data_ultima_atualizacao": "2026-12-11T11:13:16.596083-04:00",
-"ultima_edicao": null,
+"data_ultima_atualizacao": "2026-12-14T13:00:25.422907-04:00",
+"ultima_edicao": "2026-12-14T13:00:25.155358-04:00",
 "tipo": 1,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -61595,6 +61595,162 @@
 "anexadas": [],
 "autores": [
 79
+]
+},
+{
+"id": 12108,
+"__str__": "Moção nº 109 de 2026",
+"link_detail_backend": "/materia/12108",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T11:19:55Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 109,
+"ano": 2026,
+"numero_protocolo": 1316,
+"data_apresentacao": "2026-12-14",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Moção de Pesar pelo falecimento da senhora Lourdes Fonseca da Silva, ocorrido no dia 12 de dezembro de 2026, aos 77 anos de idade, manifestando condolências e solidariedade aos seus familiares e amigos.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12108/mocao_de_pesar_lourdes_fonseca_da_silva_1__ass.pdf",
+"data_ultima_atualizacao": "2026-12-14T07:32:58.112097-04:00",
+"ultima_edicao": "2026-12-14T07:32:57.873331-04:00",
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12109,
+"__str__": "Moção nº 110 de 2026",
+"link_detail_backend": "/materia/12109",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T14:02:01Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 110,
+"ano": 2026,
+"numero_protocolo": 1317,
+"data_apresentacao": "2026-12-14",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“A Vereadora que esta subscreve, solicita à nobre\nMesa, consultado o Augusto e Soberano Plenário,\nna forma regimental, vem através desta manifestar\nseu reconhecimento e encaminhar a presente\nMOÇÃO DE APLAUSOS AOS ASSISTENTES\nTÉCNICOS DO CENTRO\nINTERDISCIPLINAR DE PESQUISAS EM\nESPORTE E EXERCÍCIO FÍSICO (CIPEEF),\npelos relevantes serviços prestados, dedicação,\ncompromisso e contribuição para o fortalecimento\ndo esporte e desenvolvimento dos atletas do\nMunicípio de Cáceres-MT.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12109/emissao_883a16da262ac936f18f94ad_oficio-interno-5.695-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-14T10:17:26.492283-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12110,
+"__str__": "Requerimento nº 205 de 2026",
+"link_detail_backend": "/materia/12110",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T14:04:26Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 205,
+"ano": 2026,
+"numero_protocolo": 1318,
+"data_apresentacao": "2026-12-14",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Requer-se informações sobre possíveis atrasos\nnos pagamentos e salários de trabalhadores\nterceirizados da Prefeitura, bem como\nesclarecimentos sobre a contratação de materiais\nde iluminação natalina, no valor de R$\n226.845,00.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12110/emissao_b55edb94691989537c20e3f8_oficio-interno-5.696-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-14T10:20:16.480429-04:00",
+"ultima_edicao": null,
+"tipo": 4,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
 ]
 }
 ]
