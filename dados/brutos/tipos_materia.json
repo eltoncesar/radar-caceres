@@ -202,5 +202,17 @@
 "quorum_minimo_votacao": null,
 "sequencia_numeracao": "A",
 "sequencia_regimental": 1
+},
+{
+"id": 24,
+"__str__": "Emenda Impositiva",
+"link_detail_backend": "/sistema/materia/tipo/24",
+"metadata": {},
+"sigla": "EIMP",
+"descricao": "Emenda Impositiva",
+"num_automatica": false,
+"quorum_minimo_votacao": null,
+"sequencia_numeracao": "A",
+"sequencia_regimental": 18
 }
 ]
