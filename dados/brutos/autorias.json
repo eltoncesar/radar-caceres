@@ -158074,5 +158074,275 @@
 "primeiro_autor": true,
 "autor": 119,
 "materia": 12110
+},
+{
+"id": 17962,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 27 de 2026",
+"link_detail_backend": "/materia/autoria/17962",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12111
+},
+{
+"id": 17963,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 28 de 2026",
+"link_detail_backend": "/materia/autoria/17963",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12112
+},
+{
+"id": 17964,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 29 de 2026",
+"link_detail_backend": "/materia/autoria/17964",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12113
+},
+{
+"id": 17965,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 30 de 2026",
+"link_detail_backend": "/materia/autoria/17965",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12114
+},
+{
+"id": 17966,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 31 de 2026",
+"link_detail_backend": "/materia/autoria/17966",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12115
+},
+{
+"id": 17967,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 32 de 2026",
+"link_detail_backend": "/materia/autoria/17967",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12116
+},
+{
+"id": 17968,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 33 de 2026",
+"link_detail_backend": "/materia/autoria/17968",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12117
+},
+{
+"id": 17969,
+"__str__": "Autoria: VALDENÍRIA - Emenda Parlamentar nº 34 de 2026",
+"link_detail_backend": "/materia/autoria/17969",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12118
+},
+{
+"id": 17970,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Parlamentar nº 35 de 2026",
+"link_detail_backend": "/materia/autoria/17970",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12119
+},
+{
+"id": 17971,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Parlamentar nº 36 de 2026",
+"link_detail_backend": "/materia/autoria/17971",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12120
+},
+{
+"id": 17972,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Parlamentar nº 37 de 2026",
+"link_detail_backend": "/materia/autoria/17972",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12121
+},
+{
+"id": 17973,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Parlamentar nº 38 de 2026",
+"link_detail_backend": "/materia/autoria/17973",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12122
+},
+{
+"id": 17974,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Emenda Parlamentar nº 39 de 2026",
+"link_detail_backend": "/materia/autoria/17974",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12123
+},
+{
+"id": 17975,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17975",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 71,
+"materia": 12124
+},
+{
+"id": 17976,
+"__str__": "Autoria: MESA DIRETORA DA CÂMARA MUNICIPAL DE CÁCERES - MDCMC - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17976",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 57,
+"materia": 12124
+},
+{
+"id": 17977,
+"__str__": "Autoria: ELIS ENFERMEIRA - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17977",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 119,
+"materia": 12124
+},
+{
+"id": 17978,
+"__str__": "Autoria: ISAÍAS BEZERRA - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17978",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 75,
+"materia": 12124
+},
+{
+"id": 17979,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17979",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 86,
+"materia": 12124
+},
+{
+"id": 17980,
+"__str__": "Autoria: PASTORELLO - Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/17980",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 3,
+"materia": 12124
+},
+{
+"id": 17981,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17981",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 71,
+"materia": 12125
+},
+{
+"id": 17982,
+"__str__": "Autoria: MESA DIRETORA DA CÂMARA MUNICIPAL DE CÁCERES - MDCMC - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17982",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 57,
+"materia": 12125
+},
+{
+"id": 17983,
+"__str__": "Autoria: ELIS ENFERMEIRA - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17983",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 119,
+"materia": 12125
+},
+{
+"id": 17984,
+"__str__": "Autoria: ISAÍAS BEZERRA - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17984",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 75,
+"materia": 12125
+},
+{
+"id": 17985,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17985",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 86,
+"materia": 12125
+},
+{
+"id": 17986,
+"__str__": "Autoria: PASTORELLO - Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/autoria/17986",
+"metadata": {},
+"primeiro_autor": false,
+"autor": 3,
+"materia": 12125
+},
+{
+"id": 17987,
+"__str__": "Autoria: PASTOR JÚNIOR - Emenda Parlamentar nº 40 de 2026",
+"link_detail_backend": "/materia/autoria/17987",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12126
+},
+{
+"id": 17988,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Emenda Parlamentar nº 41 de 2026",
+"link_detail_backend": "/materia/autoria/17988",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12127
+},
+{
+"id": 17989,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Emenda Parlamentar nº 42 de 2026",
+"link_detail_backend": "/materia/autoria/17989",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12128
+},
+{
+"id": 17990,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Emenda Parlamentar nº 43 de 2026",
+"link_detail_backend": "/materia/autoria/17990",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12129
+},
+{
+"id": 17991,
+"__str__": "Autoria: JERÔNIMO GONÇALVES - Emenda Parlamentar nº 44 de 2026",
+"link_detail_backend": "/materia/autoria/17991",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 9,
+"materia": 12130
 }
 ]

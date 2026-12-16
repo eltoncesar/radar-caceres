@@ -58756,13 +58756,13 @@
 "polemica": false,
 "objeto": "",
 "complementar": false,
-"ementa": "VETO PARCIAL AO PROJETO DE LEI COMPLEMENTAR N.º 254,  DE 11 DE JULHO DE 2026",
+"ementa": "VETO PARCIAL AO PROJETO DE LEI COMPLEMENTAR N.º 254, DE 11 DE JULHO DE 2026, que \"dispõe sobre o ressarcimento das despesas decorrentes da inscrição de créditos municipais em cadastros de proteção ao crédito e dá outras providências\" assim como as Razões do Veto, para apreciação dessa Emérita Câmara, em anexo.",
 "indexacao": "",
 "observacao": "",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12046/lei_complementar_no_260_de_30_de_novembro_de_2026.pdf",
-"data_ultima_atualizacao": "2026-12-01T10:25:17.218623-04:00",
-"ultima_edicao": "2026-12-01T10:24:26.366316-04:00",
+"data_ultima_atualizacao": "2026-12-15T11:04:07.827944-04:00",
+"ultima_edicao": "2026-12-15T11:04:07.574553-04:00",
 "tipo": 19,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -61583,11 +61583,11 @@
 "complementar": false,
 "ementa": "Dispõe sobre autorização para firmar Termo de Convênio com a Associação de Ajuda aos Animais de Cáceres – AAAC e sobre a abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Meio Ambiente e Desenvolvimento Econômico, para aquisição de materiais destinados à estruturação do Centro de Proteção Animal de Cáceres – CPA/AAAC, e dá outras providências.",
 "indexacao": "",
-"observacao": "",
+"observacao": "Protocolo 1.443/2026 - 1Doc",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12107/projeto_de_lei_n_39_de_11_de_dezembro_de_2026.pdf",
-"data_ultima_atualizacao": "2026-12-11T13:54:47.030797-04:00",
-"ultima_edicao": "2026-12-11T13:53:19.759347-04:00",
+"data_ultima_atualizacao": "2026-12-15T16:30:51.382323-04:00",
+"ultima_edicao": "2026-12-15T16:30:51.166431-04:00",
 "tipo": 14,
 "regime_tramitacao": 4,
 "tipo_origem_externa": null,
@@ -61751,6 +61751,1026 @@
 "anexadas": [],
 "autores": [
 119
+]
+},
+{
+"id": 12111,
+"__str__": "Emenda Parlamentar nº 27 de 2026",
+"link_detail_backend": "/materia/12111",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:10:50Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 27,
+"ano": 2026,
+"numero_protocolo": 1319,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à Judokan para aulas gratuitas de judô a crianças e adolescentes.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12111/emenda_loa_2027_valdeniria_01_judokan_aulas_de_judo.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:24:25.317915-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12112,
+"__str__": "Emenda Parlamentar nº 28 de 2026",
+"link_detail_backend": "/materia/12112",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:12:23Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 28,
+"ano": 2026,
+"numero_protocolo": 1320,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Reforça a dotação da UPA 24 Horas de Cáceres “José Souto Farias”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12112/emenda_loa_2027_valdeniria_02_upa_24h.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:25:40.684234-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12113,
+"__str__": "Emenda Parlamentar nº 29 de 2026",
+"link_detail_backend": "/materia/12113",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:13:39Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 29,
+"ano": 2026,
+"numero_protocolo": 1321,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos a exames de colonoscopia para pacientes do SUS com hipótese diagnóstica de câncer.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12113/emenda_loa_2027_valdeniria_03_colonoscopia.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:26:59.885149-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12114,
+"__str__": "Emenda Parlamentar nº 30 de 2026",
+"link_detail_backend": "/materia/12114",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:15:49Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 30,
+"ano": 2026,
+"numero_protocolo": 1322,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao CONSEG de Cáceres para o projeto “Acolher e Proteger”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12114/emenda_loa_2027_valdeniria_04_conseg_acolher_e_proteger.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:28:22.092687-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12115,
+"__str__": "Emenda Parlamentar nº 31 de 2026",
+"link_detail_backend": "/materia/12115",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:17:55Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 31,
+"ano": 2026,
+"numero_protocolo": 1323,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Reforça a dotação para a manutenção do Conselho Municipal dos Direitos da Mulher de Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12115/emenda_loa_2027_valdeniria_05_conselho_direitos_da_mulher.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:30:16.040723-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12116,
+"__str__": "Emenda Parlamentar nº 32 de 2026",
+"link_detail_backend": "/materia/12116",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:19:09Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 32,
+"ano": 2026,
+"numero_protocolo": 1324,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à aquisição de aduelas e manilhas de concreto para bueiros nas estradas vicinais da Comunidade Boa Esperança.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12116/emenda_loa_2027_valdeniria_06_aduelas_manilhas_boa_esperanca.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:32:47.370906-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12117,
+"__str__": "Emenda Parlamentar nº 33 de 2026",
+"link_detail_backend": "/materia/12117",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:20:57Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 33,
+"ano": 2026,
+"numero_protocolo": 1325,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à Associação Ajuda aos Animais de Cáceres para a castração de animais.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12117/emenda_loa_2027_valdeniria_07_aaac_castracao_de_animais.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:34:53.618265-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12118,
+"__str__": "Emenda Parlamentar nº 34 de 2026",
+"link_detail_backend": "/materia/12118",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-14T17:22:17Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 34,
+"ano": 2026,
+"numero_protocolo": 1326,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao Instituto Grupo Chalana para a “Festa, Tradição e Emoção em Cáceres”, com prova de laço comprido e programação cultural pantaneira.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12118/emenda_loa_2027_valdeniria_08_grupo_chalana_festa_tradicao.pdf",
+"data_ultima_atualizacao": "2026-12-15T08:36:35.374064-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+1
+]
+},
+{
+"id": 12119,
+"__str__": "Emenda Parlamentar nº 35 de 2026",
+"link_detail_backend": "/materia/12119",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T13:22:36Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 35,
+"ano": 2026,
+"numero_protocolo": 1327,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para a realização de Copa de Futebol \nde Areia no bairro Cohab Nova",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12119/marcos_ribeiro_-_futebol_de_areia_1.pdf",
+"data_ultima_atualizacao": "2026-12-15T09:42:23.944070-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12120,
+"__str__": "Emenda Parlamentar nº 36 de 2026",
+"link_detail_backend": "/materia/12120",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T13:28:20Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 36,
+"ano": 2026,
+"numero_protocolo": 1328,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à aquisição de material asfáltico fresado para o \nrevestimento de vias não pavimentadas.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12120/emenda_loa_2027_marcos_ribeiro_01_fresado_asfaltico_vias_nao_pavimentadas.pdf",
+"data_ultima_atualizacao": "2026-12-15T09:44:56.376444-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12121,
+"__str__": "Emenda Parlamentar nº 37 de 2026",
+"link_detail_backend": "/materia/12121",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T13:33:50Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 37,
+"ano": 2026,
+"numero_protocolo": 1329,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao Instituto Cooperar para o atendimento de \ncrianças e adolescentes com Transtorno do Espectro Autista (TEA).",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12121/emenda_loa_2027_marcos_ribeiro_02_instituto_cooperar_atendimento_tea.pdf",
+"data_ultima_atualizacao": "2026-12-15T09:51:29.950191-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12122,
+"__str__": "Emenda Parlamentar nº 38 de 2026",
+"link_detail_backend": "/materia/12122",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T13:54:10Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 38,
+"ano": 2026,
+"numero_protocolo": 1330,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao CONSEG de Cáceres para o projeto “Esporte \nque Transforma”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12122/emenda_loa_2027_marcos_ribeiro_03_conseg_esporte_que_transforma.pdf",
+"data_ultima_atualizacao": "2026-12-15T10:11:21.232200-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+70
+]
+},
+{
+"id": 12123,
+"__str__": "Emenda Parlamentar nº 39 de 2026",
+"link_detail_backend": "/materia/12123",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T15:32:31Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 39,
+"ano": 2026,
+"numero_protocolo": 1331,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao Lar das Servas de Maria para o acolhimento de pessoas idosas e a manutenção da enfermaria.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12123/01_emenda_loa_2027_jeronimo_lar_das_servas_de_maria.pdf",
+"data_ultima_atualizacao": "2026-12-15T11:51:10.859069-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+9
+]
+},
+{
+"id": 12124,
+"__str__": "Projeto de Lei nº 49 de 2026",
+"link_detail_backend": "/materia/12124",
+"metadata": {},
+"numero": 49,
+"ano": 2026,
+"numero_protocolo": 1332,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Altera os arts. 6º e 7º-A e acrescenta o art. 13-A à Lei nº 3.442, de 9 de dezembro de 2026, para dispor sobre a responsabilidade pela elaboração do plano de trabalho nas transferências a instituições privadas sem fins lucrativos, suspender a contagem dos prazos durante o recesso parlamentar e dar caráter indicativo ao cronograma de desembolso das emendas parlamentares individuais impositivas.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12124/projeto_de_lei_altera_a_lei_municipal_3_442_2026.pdf",
+"data_ultima_atualizacao": "2026-12-15T11:54:00.939997-04:00",
+"ultima_edicao": null,
+"tipo": 1,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119,
+71,
+75,
+57,
+86,
+3
+]
+},
+{
+"id": 12125,
+"__str__": "Projeto de Resolução nº 16 de 2026",
+"link_detail_backend": "/materia/12125",
+"metadata": {},
+"numero": 16,
+"ano": 2026,
+"numero_protocolo": 1333,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Acrescenta o Capítulo I-A ao Título VII do Regimento Interno da Câmara Municipal de Cáceres (Resolução nº 10/2004), para regulamentar a apresentação e a tramitação das emendas parlamentares individuais impositivas ao Projeto de Lei Orçamentária Anual, em conformidade com a Lei Municipal nº 3.442, de 9 de dezembro de 2026.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12125/projeto_de_resolucao_emendas_impositivas_compatibilizado_lei_3442.pdf",
+"data_ultima_atualizacao": "2026-12-15T12:03:44.879861-04:00",
+"ultima_edicao": null,
+"tipo": 3,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119,
+71,
+75,
+57,
+86,
+3
+]
+},
+{
+"id": 12126,
+"__str__": "Emenda Parlamentar nº 40 de 2026",
+"link_detail_backend": "/materia/12126",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T16:00:09Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 40,
+"ano": 2026,
+"numero_protocolo": 1334,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Segue a  EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Nº ____/2026  Ao Projeto de Lei do Executivo nº 34, de 28 de setembro de 2026 (LOA 2027) Autoria Vereador Clodomiro da Silveira Pereira Junior (Pastor Júnior) – PL Destina recursos ao CONSEG de Cáceres para o projeto “Esporte que Transforma”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12126/emenda_loa_2027_pastor_junior_06_conseg_esporte_que_transforma.pdf",
+"data_ultima_atualizacao": "2026-12-15T12:09:26.568149-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12127,
+"__str__": "Emenda Parlamentar nº 41 de 2026",
+"link_detail_backend": "/materia/12127",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T15:33:24Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 41,
+"ano": 2026,
+"numero_protocolo": 1335,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à restauração da Catedral São Luiz, bem integrante do conjunto histórico tombado de Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12127/02_emenda_loa_2027_jeronimo_restauracao_catedral_sao_luiz.pdf",
+"data_ultima_atualizacao": "2026-12-15T13:22:19.079507-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+9
+]
+},
+{
+"id": 12128,
+"__str__": "Emenda Parlamentar nº 42 de 2026",
+"link_detail_backend": "/materia/12128",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T15:34:01Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 42,
+"ano": 2026,
+"numero_protocolo": 1336,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao CONSEG de Cáceres para o projeto “Acolher e Proteger”.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12128/03_emenda_loa_2027_jeronimo_conseg_acolher_e_proteger.pdf",
+"data_ultima_atualizacao": "2026-12-15T13:24:25.229524-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+9
+]
+},
+{
+"id": 12129,
+"__str__": "Emenda Parlamentar nº 43 de 2026",
+"link_detail_backend": "/materia/12129",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T15:34:54Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 43,
+"ano": 2026,
+"numero_protocolo": 1337,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para projeto de capoeira com atividades formativas e evento no Município de Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12129/04_emenda_loa_2027_jeronimo_projeto_capoeira_acel.pdf",
+"data_ultima_atualizacao": "2026-12-15T13:26:28.260742-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+9
+]
+},
+{
+"id": 12130,
+"__str__": "Emenda Parlamentar nº 44 de 2026",
+"link_detail_backend": "/materia/12130",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-15T15:35:50Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 44,
+"ano": 2026,
+"numero_protocolo": 1338,
+"data_apresentacao": "2026-12-15",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Amplia o atendimento multiprofissional a pessoas com Transtorno do Espectro Autista (TEA) no CER II.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12130/05_emenda_loa_2027_jeronimo_atendimento_multiprofissional_tea_cer_ii.pdf",
+"data_ultima_atualizacao": "2026-12-15T13:29:19.604070-04:00",
+"ultima_edicao": null,
+"tipo": 8,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+9
 ]
 }
 ]
