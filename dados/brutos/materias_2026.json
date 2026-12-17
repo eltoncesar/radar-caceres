@@ -62799,7 +62799,7 @@
 "observacao": "",
 "resultado": "",
 "texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12131/projeto_de_lei_no_37_de_02_de_dezembro_de_2026..pdf",
-"data_ultima_atualizacao": "2026-12-16T07:51:57.232248-04:00",
+"data_ultima_atualizacao": "2026-12-17T07:22:24.448278-04:00",
 "ultima_edicao": "2026-12-16T07:50:51.358206-04:00",
 "tipo": 14,
 "regime_tramitacao": 4,
@@ -63321,6 +63321,838 @@
 120,
 10,
 12
+]
+},
+{
+"id": 12142,
+"__str__": "Emenda Impositiva nº 27 de 2026",
+"link_detail_backend": "/materia/12142",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-16T20:15:24Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 27,
+"ano": 2026,
+"numero_protocolo": 1350,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "SEGUE EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Nº ____/2026 Ao Projeto de Lei do Executivo nº 34, de 28 de setembro de 2026 (LOA 2027) Autoria Vereador Clodomiro da Silveira Pereira Junior (Pastor Júnior) – PL Destina recursos à oferta de sessões de oxigenoterapia hiperbárica a pacientes do SUS com feridas crônicas de difícil cicatrização.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12142/emenda_loa_2027_pastor_junior_01_oxigenoterapia_hiperbarica_feridas_cronicas.pdf",
+"data_ultima_atualizacao": "2026-12-17T08:09:51.667302-04:00",
+"ultima_edicao": "2026-12-17T08:08:40.935777-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12143,
+"__str__": "Moção nº 112 de 2026",
+"link_detail_backend": "/materia/12143",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T11:30:44Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 112,
+"ano": 2026,
+"numero_protocolo": 1351,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“A Vereadora que esta subscreve apresenta à\napreciação do Plenário a presente Moção de\nAplausos à atleta Alicia Ohara Barros Jorge da\nCunha, em reconhecimento à sua brilhante\nconquista da medalha de prata nas Paralimpíadas\nEscolares, realizadas na cidade de São Paulo, na\nmodalidade Parabadminton.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12143/emissao_e8a555427e323f6eea0a7208_oficio-interno-5.816-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-17T08:19:33.207387-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12144,
+"__str__": "Emenda Impositiva nº 28 de 2026",
+"link_detail_backend": "/materia/12144",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T12:18:05Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 28,
+"ano": 2026,
+"numero_protocolo": 1352,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Destina recursos à ampliação da escala de plantões médicos de clínica geral na UPA 24 Horas de Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12144/emissao_e53142e22e686e2b86ee9695_oficio-interno-5.819-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-17T08:48:49.545048-04:00",
+"ultima_edicao": "2026-12-17T08:48:20.937347-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+12
+]
+},
+{
+"id": 12145,
+"__str__": "Emenda Impositiva nº 29 de 2026",
+"link_detail_backend": "/materia/12145",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T12:20:58Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 29,
+"ano": 2026,
+"numero_protocolo": 1353,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Destina recursos à reforma e a reparos em Unidades Básicas de Saúde do Município.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12145/emissao_cc24c9dd01944d8d121a4173_oficio-interno-1--5.819-2026_assinado_versaoimpressao_1.pdf",
+"data_ultima_atualizacao": "2026-12-17T08:54:15.284745-04:00",
+"ultima_edicao": "2026-12-17T08:53:52.454032-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+12
+]
+},
+{
+"id": 12146,
+"__str__": "Emenda Impositiva nº 30 de 2026",
+"link_detail_backend": "/materia/12146",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T12:27:54Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 30,
+"ano": 2026,
+"numero_protocolo": 1354,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "EMENDA PARLAMENTAR INDIVIDUAL IMPOSITIVA Destina recursos à execução de pavimentação asfáltica de vias urbanas do Município de Cáceres.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12146/emissao_2679f4075717d1562d2690e3_oficio-interno-4--5.819-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-17T08:58:50.304142-04:00",
+"ultima_edicao": "2026-12-17T08:58:15.534526-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+12
+]
+},
+{
+"id": 12147,
+"__str__": "Moção nº 113 de 2026",
+"link_detail_backend": "/materia/12147",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:18:30Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 113,
+"ano": 2026,
+"numero_protocolo": 1355,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“O Vereador que abaixo subscreve solicita à nobre Mesa,\nconsultado o augusto e soberano Plenário, na forma\nregimental, vem através desta, encaminhar a presente MOÇÃO\nDE APLAUSOS aos membros da Diretoria, à Comissão das\nMulheres e aos voluntários da Associação do Clube de Cabos e\nSoldados do 6º BPM, em reconhecimento aos relevantes\nserviços prestados à comunidade por meio da realização do\nevento Dia das Crianças 2026.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12147/mocao_de_aplauso_2.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:31:57.917768-04:00",
+"ultima_edicao": null,
+"tipo": 6,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+76
+]
+},
+{
+"id": 12148,
+"__str__": "Emenda Impositiva nº 31 de 2026",
+"link_detail_backend": "/materia/12148",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:05:50Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 31,
+"ano": 2026,
+"numero_protocolo": 1356,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para a realização do Circuito de \nFutebol Society nos bairros de Cáceres-MT.\nCom fundamento no art. 166, § 3º, da Constituição Federal e nos arts. 137, §§ 2º e 3º, e 137-A da Lei \nOrgânica do Município de Cáceres, o vereador que subscreve apresenta à Comissão Mista a seguinte \nemenda ao Projeto de Lei nº 34/2026.\nArt. 1º Fica acrescido o valor de R$ 150.000,00 (cento e cinquenta mil reais) à dotação da ação 1040, \npara a realização de Circuito de Futebol Society.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12148/01_-_emenda_impositiva_loa_2027_-_pacheco_-__circuito_de_futebol_society_pdf.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:36:21.569245-04:00",
+"ultima_edicao": "2026-12-17T09:35:31.076370-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+86
+]
+},
+{
+"id": 12149,
+"__str__": "Emenda Impositiva nº 32 de 2026",
+"link_detail_backend": "/materia/12149",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:07:52Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 32,
+"ano": 2026,
+"numero_protocolo": 1357,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para a realização do Circuito de \nFutsal em Cáceres-MT.\nCom fundamento no art. 166, § 3º, da Constituição Federal e nos arts. 137, §§ 2º e 3º, e 137-A da Lei \nOrgânica do Município de Cáceres, o vereador que subscreve apresenta à Comissão Mista a seguinte \nemenda ao Projeto de Lei nº 34/2026.\nArt. 1º Fica acrescido o valor de R$ 30.000,00 (trinta mil reais) à dotação da ação 1040, para a \nrealização de Circuito de Futsal em Cáceres",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12149/02_-_emenda_impositiva_loa_2027_-_pacheco_-__circuito_de_futsal_pdf.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:40:12.409442-04:00",
+"ultima_edicao": "2026-12-17T09:39:53.726038-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+86
+]
+},
+{
+"id": 12150,
+"__str__": "Indicação nº 766 de 2026",
+"link_detail_backend": "/materia/12150",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:18:09Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 766,
+"ano": 2026,
+"numero_protocolo": 1358,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica ao Governo do Estado de Mato Grosso a inclusão do Município de Cáceres nas iniciativas estaduais de atração de investimentos destinados à implantação de hotéis, pousadas e demais empreendimentos voltados ao desenvolvimento do turismo de natureza e à conservação ambiental do Pantanal Mato-Grossense.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12150/indicacao_-_governo_do_estado_-_inclusao_de_caceres_no_programa__de_incentivo_ao_turismo_no_pantanal_ass.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:44:47.341428-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12151,
+"__str__": "Indicação nº 767 de 2026",
+"link_detail_backend": "/materia/12151",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:24:10Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 767,
+"ano": 2026,
+"numero_protocolo": 1359,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "indico ao Executivo Municipal, à Secretaria Municipal de Saúde, a necessidade de viabilizar a aquisição e instalação de uma cadeira odontológica na Unidade Básica de Saúde (UBS) do Distrito de Horizonte D’Oeste, que atualmente se encontra em reforma.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12151/indicacao_cadeira_odontologica_ubs_horizonte_doeste.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:46:27.143548-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+74
+]
+},
+{
+"id": 12152,
+"__str__": "Indicação nº 768 de 2026",
+"link_detail_backend": "/materia/12152",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:22:00Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 768,
+"ano": 2026,
+"numero_protocolo": 1360,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "“Indica ao Governo do Estado de Mato Grosso, por intermédio da Secretaria de Estado de Infraestrutura e Logística (SINFRA-MT), em caráter de máxima urgência, o envio de profissional técnico habilitado ao Município de Cáceres para realização de vistoria e fiscalização das obras de requalificação urbana da Orla do Rio Paraguai, com posterior apresentação de parecer técnico aos vereadores da Câmara Municipal.”",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12152/indicacao_-_governo_do_estado_-_sinfra_-_fiscalizacao_das_obras_da_orla_ass.pdf",
+"data_ultima_atualizacao": "2026-12-17T09:48:09.388168-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+29
+]
+},
+{
+"id": 12153,
+"__str__": "Emenda Impositiva nº 33 de 2026",
+"link_detail_backend": "/materia/12153",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:10:26Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 33,
+"ano": 2026,
+"numero_protocolo": 1361,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para a realização da Projeto de Balé Clássico.\nCom fundamento no art. 166, § 3º, da Constituição Federal e nos arts. 137, §§ 2º e 3º, e 137-A da Lei \nOrgânica do Município de Cáceres, o vereador que subscreve apresenta à Comissão Mista a seguinte \nemenda ao Projeto de Lei nº 34/2026.\nArt. 1º Fica acrescido o valor de R$ 20.000,00 (vinte mil reais) à dotação da ação 1029, para a \nestrutura e os serviços de apoio ao Projeto de Balé Clássico",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12153/03_-__emenda_impositiva_loa_2027_-_pacheco_-__projeto_de_bale_pdf.pdf",
+"data_ultima_atualizacao": "2026-12-17T10:04:57.163995-04:00",
+"ultima_edicao": "2026-12-17T10:04:38.765879-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+86
+]
+},
+{
+"id": 12154,
+"__str__": "Emenda Impositiva nº 34 de 2026",
+"link_detail_backend": "/materia/12154",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:12:47Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 34,
+"ano": 2026,
+"numero_protocolo": 1362,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à ACEL-MT para a realização da FEIRA \nCULTURAL E GASTRONÕMICA nos bairros da cidade.\nCom fundamento no art. 166, § 3º, da Constituição Federal e nos arts. 137, §§ 2º e 3º, e 137-A da Lei \nOrgânica do Município de Cáceres, o vereador que subscreve apresenta à Comissão Mista a seguinte \nemenda ao Projeto de Lei nº 34/2026.\nArt. 1º Fica acrescido o valor de R$ 60.000,00 (cento e vinte mil reais) à dotação da ação 1029, para \na estrutura e os serviços de apoio da FEIRA CULTURAL E GASTRONÕMICA",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12154/04_-__emenda_impositiva_loa_2027_-_pacheco_-__feira_cultural_e_comunitaria_pdf.pdf",
+"data_ultima_atualizacao": "2026-12-17T10:11:27.236335-04:00",
+"ultima_edicao": "2026-12-17T10:10:03.762389-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+86
+]
+},
+{
+"id": 12155,
+"__str__": "Indicação nº 769 de 2026",
+"link_detail_backend": "/materia/12155",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:32:24Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 769,
+"ano": 2026,
+"numero_protocolo": 1363,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "O Vereador ISAÍAS BEZERRA indica à Excelentíssima Senhora Prefeita Municipal de Cáceres-MT, Antônia Eliene Liberato Dias, com cópia à Secretaria Municipal de Infraestrutura e Logística, que sejam adotadas as providências necessárias para a realização dos serviços de cascalhamento e patrolamento das vias públicas do Bairro Jardim Solução, no município de Cáceres-MT.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12155/indicacao_de_patrolamento_e_cascalhamento_no_bairro_jardim_solucao._ass.pdf",
+"data_ultima_atualizacao": "2026-12-17T10:15:05.733752-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+75
+]
+},
+{
+"id": 12156,
+"__str__": "Indicação nº 770 de 2026",
+"link_detail_backend": "/materia/12156",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:36:50Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 770,
+"ano": 2026,
+"numero_protocolo": 1364,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Indica ao Poder Executivo Municipal, por intermédio da Prefeita Municipal Antônia Eliene Liberato Dias, com cópia à Secretaria Municipal de Saúde, a necessidade de realização de campanha de conscientização e prevenção à COVID-19, diante do aumento de novos casos no Município de Cáceres",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12156/assinada_-_indicacao_17-12-2026_covid.pdf",
+"data_ultima_atualizacao": "2026-12-17T10:18:15.060694-04:00",
+"ultima_edicao": null,
+"tipo": 5,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+121
+]
+},
+{
+"id": 12157,
+"__str__": "Emenda Impositiva nº 35 de 2026",
+"link_detail_backend": "/materia/12157",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-17T13:15:02Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 35,
+"ano": 2026,
+"numero_protocolo": 1365,
+"data_apresentacao": "2026-12-17",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao cuidado domiciliar e à reabilitação de idosos \nacamados ou com mobilidade reduzida.\nCom fundamento no art. 166, § 3º, da Constituição Federal e nos arts. 137, §§ 2º e 3º, e 137-A da Lei \nOrgânica do Município de Cáceres, o vereador que subscreve apresenta à Comissão Mista a seguinte emenda \nao Projeto de Lei nº 34/2026.\nArt. 1º Fica acrescido o valor de R$ 260.000,00 (duzentos e sessenta mil reais) à dotação da ação 2028, para \nfisioterapia, reabilitação geriátrica e insumos de enfermagem no cuidado domiciliar de idosos acamados ou \ncom mobilidade reduzida, inclusive os residentes em instituições de longa permanência",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12157/05_-_emenda_impositiva_loa_2027_-_pacheco_-_cuidado_domiciliar_e_reabilitacao_de_idosos_pdf.pdf",
+"data_ultima_atualizacao": "2026-12-17T10:20:45.138334-04:00",
+"ultima_edicao": "2026-12-17T10:20:28.123858-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+86
 ]
 }
 ]

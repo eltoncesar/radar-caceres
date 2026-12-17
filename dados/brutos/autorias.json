@@ -158515,5 +158515,158 @@
 "primeiro_autor": false,
 "autor": 12,
 "materia": 12141
+},
+{
+"id": 18011,
+"__str__": "Autoria: PASTOR JÚNIOR - Emenda Impositiva nº 27 de 2026",
+"link_detail_backend": "/materia/autoria/18011",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12142
+},
+{
+"id": 18012,
+"__str__": "Autoria: ELIS ENFERMEIRA - Moção nº 112 de 2026",
+"link_detail_backend": "/materia/autoria/18012",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12143
+},
+{
+"id": 18013,
+"__str__": "Autoria: RUBENS MACEDO - Emenda Impositiva nº 28 de 2026",
+"link_detail_backend": "/materia/autoria/18013",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 12,
+"materia": 12144
+},
+{
+"id": 18014,
+"__str__": "Autoria: RUBENS MACEDO - Emenda Impositiva nº 29 de 2026",
+"link_detail_backend": "/materia/autoria/18014",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 12,
+"materia": 12145
+},
+{
+"id": 18015,
+"__str__": "Autoria: RUBENS MACEDO - Emenda Impositiva nº 30 de 2026",
+"link_detail_backend": "/materia/autoria/18015",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 12,
+"materia": 12146
+},
+{
+"id": 18016,
+"__str__": "Autoria: PASTOR JÚNIOR - Moção nº 113 de 2026",
+"link_detail_backend": "/materia/autoria/18016",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12147
+},
+{
+"id": 18017,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Emenda Impositiva nº 31 de 2026",
+"link_detail_backend": "/materia/autoria/18017",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12148
+},
+{
+"id": 18018,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Emenda Impositiva nº 32 de 2026",
+"link_detail_backend": "/materia/autoria/18018",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12149
+},
+{
+"id": 18019,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 766 de 2026",
+"link_detail_backend": "/materia/autoria/18019",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12150
+},
+{
+"id": 18020,
+"__str__": "Autoria: MANGA ROSA - Indicação nº 767 de 2026",
+"link_detail_backend": "/materia/autoria/18020",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12151
+},
+{
+"id": 18021,
+"__str__": "Autoria: FRANCO VALÉRIO - Indicação nº 768 de 2026",
+"link_detail_backend": "/materia/autoria/18021",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12152
+},
+{
+"id": 18022,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Emenda Impositiva nº 33 de 2026",
+"link_detail_backend": "/materia/autoria/18022",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12153
+},
+{
+"id": 18023,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Emenda Impositiva nº 34 de 2026",
+"link_detail_backend": "/materia/autoria/18023",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12154
+},
+{
+"id": 18024,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 769 de 2026",
+"link_detail_backend": "/materia/autoria/18024",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12155
+},
+{
+"id": 18025,
+"__str__": "Autoria: JORGE AUGUSTO - Indicação nº 770 de 2026",
+"link_detail_backend": "/materia/autoria/18025",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12156
+},
+{
+"id": 18026,
+"__str__": "Autoria: PACHECO CABELEIREIRO - Emenda Impositiva nº 35 de 2026",
+"link_detail_backend": "/materia/autoria/18026",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 86,
+"materia": 12157
+},
+{
+"id": 18027,
+"__str__": "Autoria: JORGE AUGUSTO - Indicação nº 771 de 2026",
+"link_detail_backend": "/materia/autoria/18027",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12158
 }
 ]

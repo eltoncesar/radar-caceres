@@ -1,5 +1,5 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "totais": {
   "parlamentares": 51,
   "mandatos": 21,
@@ -12,8 +12,8 @@
   "tipos_justificativa": 18,
   "sessoes": 153,
   "materias_2025": 1515,
-  "materias_2026": 1346,
-  "autorias": 17613,
+  "materias_2026": 1362,
+  "autorias": 17630,
   "presenca_abertura": 7121,
   "presenca_ordem_dia": 7226,
   "justificativas_ausencia": 79,
@@ -23,7 +23,7 @@
   "composicao_mesa": 52,
   "cargos_mesa": 20,
   "status_tramitacao": 54,
-  "tramitacoes": 16408,
+  "tramitacoes": 16427,
   "oradores": 957,
   "tipos_norma": 11,
   "normas": 919
