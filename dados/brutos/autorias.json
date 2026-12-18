@@ -158668,5 +158668,167 @@
 "primeiro_autor": true,
 "autor": 121,
 "materia": 12158
+},
+{
+"id": 18028,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 36 de 2026",
+"link_detail_backend": "/materia/autoria/18028",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12159
+},
+{
+"id": 18029,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 37 de 2026",
+"link_detail_backend": "/materia/autoria/18029",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12160
+},
+{
+"id": 18030,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 38 de 2026",
+"link_detail_backend": "/materia/autoria/18030",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12161
+},
+{
+"id": 18031,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 39 de 2026",
+"link_detail_backend": "/materia/autoria/18031",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12162
+},
+{
+"id": 18032,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 40 de 2026",
+"link_detail_backend": "/materia/autoria/18032",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12163
+},
+{
+"id": 18033,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 41 de 2026",
+"link_detail_backend": "/materia/autoria/18033",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12164
+},
+{
+"id": 18034,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Emenda Impositiva nº 42 de 2026",
+"link_detail_backend": "/materia/autoria/18034",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12165
+},
+{
+"id": 18035,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Emenda Impositiva nº 43 de 2026",
+"link_detail_backend": "/materia/autoria/18035",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12166
+},
+{
+"id": 18036,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Emenda Impositiva nº 44 de 2026",
+"link_detail_backend": "/materia/autoria/18036",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12167
+},
+{
+"id": 18037,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Emenda Impositiva nº 45 de 2026",
+"link_detail_backend": "/materia/autoria/18037",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12168
+},
+{
+"id": 18038,
+"__str__": "Autoria: FLÁVIO NEGAÇÃO - Emenda Impositiva nº 46 de 2026",
+"link_detail_backend": "/materia/autoria/18038",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 71,
+"materia": 12169
+},
+{
+"id": 18039,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Impositiva nº 47 de 2026",
+"link_detail_backend": "/materia/autoria/18039",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12170
+},
+{
+"id": 18040,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 772 de 2026",
+"link_detail_backend": "/materia/autoria/18040",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12171
+},
+{
+"id": 18041,
+"__str__": "Autoria: ISAÍAS BEZERRA - Indicação nº 773 de 2026",
+"link_detail_backend": "/materia/autoria/18041",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 75,
+"materia": 12172
+},
+{
+"id": 18042,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Impositiva nº 48 de 2026",
+"link_detail_backend": "/materia/autoria/18042",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12173
+},
+{
+"id": 18043,
+"__str__": "Autoria: MARCOS RIBEIRO - Emenda Impositiva nº 49 de 2026",
+"link_detail_backend": "/materia/autoria/18043",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 70,
+"materia": 12174
+},
+{
+"id": 18044,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 774 de 2026",
+"link_detail_backend": "/materia/autoria/18044",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12175
+},
+{
+"id": 18045,
+"__str__": "Autoria: PASTOR JÚNIOR - Indicação nº 775 de 2026",
+"link_detail_backend": "/materia/autoria/18045",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 76,
+"materia": 12176
 }
 ]
