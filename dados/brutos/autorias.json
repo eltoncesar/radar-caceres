@@ -158830,5 +158830,59 @@
 "primeiro_autor": true,
 "autor": 76,
 "materia": 12176
+},
+{
+"id": 18046,
+"__str__": "Autoria: FRANCO VALÉRIO - Emenda Impositiva nº 50 de 2026",
+"link_detail_backend": "/materia/autoria/18046",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 29,
+"materia": 12177
+},
+{
+"id": 18047,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 51 de 2026",
+"link_detail_backend": "/materia/autoria/18047",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12178
+},
+{
+"id": 18048,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 208 de 2026",
+"link_detail_backend": "/materia/autoria/18048",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12179
+},
+{
+"id": 18049,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 52 de 2026",
+"link_detail_backend": "/materia/autoria/18049",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12180
+},
+{
+"id": 18050,
+"__str__": "Autoria: PASTORELLO - Requerimento nº 209 de 2026",
+"link_detail_backend": "/materia/autoria/18050",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12181
+},
+{
+"id": 18051,
+"__str__": "Autoria: MAGALY - Requerimento nº 210 de 2026",
+"link_detail_backend": "/materia/autoria/18051",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12182
 }
 ]
