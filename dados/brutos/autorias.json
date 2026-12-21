@@ -158884,5 +158884,158 @@
 "primeiro_autor": true,
 "autor": 120,
 "materia": 12182
+},
+{
+"id": 18052,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 53 de 2026",
+"link_detail_backend": "/materia/autoria/18052",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12183
+},
+{
+"id": 18053,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 54 de 2026",
+"link_detail_backend": "/materia/autoria/18053",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12184
+},
+{
+"id": 18054,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 55 de 2026",
+"link_detail_backend": "/materia/autoria/18054",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12185
+},
+{
+"id": 18055,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 56 de 2026",
+"link_detail_backend": "/materia/autoria/18055",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12186
+},
+{
+"id": 18056,
+"__str__": "Autoria: PROFESSOR DOMINGOS - Emenda Impositiva nº 57 de 2026",
+"link_detail_backend": "/materia/autoria/18056",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 10,
+"materia": 12187
+},
+{
+"id": 18057,
+"__str__": "Autoria: MANGA ROSA - Emenda Impositiva nº 58 de 2026",
+"link_detail_backend": "/materia/autoria/18057",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 74,
+"materia": 12188
+},
+{
+"id": 18058,
+"__str__": "Autoria: VALDENÍRIA - Projeto de Decreto Legislativo nº 108 de 2026",
+"link_detail_backend": "/materia/autoria/18058",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 1,
+"materia": 12189
+},
+{
+"id": 18059,
+"__str__": "Autoria: PASTORELLO - Moção nº 114 de 2026",
+"link_detail_backend": "/materia/autoria/18059",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 3,
+"materia": 12190
+},
+{
+"id": 18060,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 59 de 2026",
+"link_detail_backend": "/materia/autoria/18060",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12191
+},
+{
+"id": 18061,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 60 de 2026",
+"link_detail_backend": "/materia/autoria/18061",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12192
+},
+{
+"id": 18062,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 61 de 2026",
+"link_detail_backend": "/materia/autoria/18062",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12193
+},
+{
+"id": 18063,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 62 de 2026",
+"link_detail_backend": "/materia/autoria/18063",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12194
+},
+{
+"id": 18064,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 63 de 2026",
+"link_detail_backend": "/materia/autoria/18064",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12195
+},
+{
+"id": 18065,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 64 de 2026",
+"link_detail_backend": "/materia/autoria/18065",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12196
+},
+{
+"id": 18066,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 65 de 2026",
+"link_detail_backend": "/materia/autoria/18066",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12197
+},
+{
+"id": 18067,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 66 de 2026",
+"link_detail_backend": "/materia/autoria/18067",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12198
+},
+{
+"id": 18068,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 67 de 2026",
+"link_detail_backend": "/materia/autoria/18068",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12199
 }
 ]
