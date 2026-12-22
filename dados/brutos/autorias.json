@@ -159037,5 +159037,59 @@
 "primeiro_autor": true,
 "autor": 119,
 "materia": 12199
+},
+{
+"id": 18069,
+"__str__": "Autoria: ELIS ENFERMEIRA - Emenda Impositiva nº 68 de 2026",
+"link_detail_backend": "/materia/autoria/18069",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 119,
+"materia": 12200
+},
+{
+"id": 18070,
+"__str__": "Autoria: MAGALY - Emenda Impositiva nº 69 de 2026",
+"link_detail_backend": "/materia/autoria/18070",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12201
+},
+{
+"id": 18071,
+"__str__": "Autoria: MAGALY - Emenda Impositiva nº 70 de 2026",
+"link_detail_backend": "/materia/autoria/18071",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12202
+},
+{
+"id": 18072,
+"__str__": "Autoria: MAGALY - Emenda Impositiva nº 71 de 2026",
+"link_detail_backend": "/materia/autoria/18072",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12203
+},
+{
+"id": 18073,
+"__str__": "Autoria: MAGALY - Emenda Impositiva nº 72 de 2026",
+"link_detail_backend": "/materia/autoria/18073",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 120,
+"materia": 12204
+},
+{
+"id": 18074,
+"__str__": "Autoria: JORGE AUGUSTO - Emenda Impositiva nº 73 de 2026",
+"link_detail_backend": "/materia/autoria/18074",
+"metadata": {},
+"primeiro_autor": true,
+"autor": 121,
+"materia": 12205
 }
 ]

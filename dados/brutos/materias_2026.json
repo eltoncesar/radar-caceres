@@ -66044,5 +66044,421 @@
 "autores": [
 119
 ]
+},
+{
+"id": 12198,
+"__str__": "Emenda Impositiva nº 66 de 2026",
+"link_detail_backend": "/materia/12198",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-21T16:55:33Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 66,
+"ano": 2026,
+"numero_protocolo": 1406,
+"data_apresentacao": "2026-12-21",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à aquisição de uniformes para os profissionais da\nrede municipal de saúde.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12198/emissao_ee52cf8be40164bb3f53caa7_oficio-interno-5.937-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-21T12:58:22.512959-04:00",
+"ultima_edicao": "2026-12-21T12:57:50.784978-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12199,
+"__str__": "Emenda Impositiva nº 67 de 2026",
+"link_detail_backend": "/materia/12199",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-21T16:57:55Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 67,
+"ano": 2026,
+"numero_protocolo": 1407,
+"data_apresentacao": "2026-12-21",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos à realização da Semana Municipal da Saúde.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12199/emissao_750aac6e1c539571dc4bfdd4_oficio-interno-5.938-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-21T13:01:01.973405-04:00",
+"ultima_edicao": "2026-12-21T13:00:42.261223-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12200,
+"__str__": "Emenda Impositiva nº 68 de 2026",
+"link_detail_backend": "/materia/12200",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-21T17:03:47Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 68,
+"ano": 2026,
+"numero_protocolo": 1408,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos a equipamentos da unidade móvel rural e a\ncurativos da Atenção Básica",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12200/emissao_16fb28c20948b235a550e52e_oficio-interno-5.939-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-22T07:34:38.129273-04:00",
+"ultima_edicao": "2026-12-22T07:33:42.166796-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+119
+]
+},
+{
+"id": 12201,
+"__str__": "Emenda Impositiva nº 69 de 2026",
+"link_detail_backend": "/materia/12201",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-22T10:13:36Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 69,
+"ano": 2026,
+"numero_protocolo": 1409,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina R$ 60.000,00 à implantação de um parque infantil na zona urbana do Distrito de Nova Cáceres (Sadia) e de uma academia ao ar livre no 4º Linhão da União, em Cáceres/MT.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12201/emissao_ebc47b9b5ab324c2de524678_oficio-interno-43--3.032-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-22T08:53:02.360558-04:00",
+"ultima_edicao": "2026-12-22T08:51:45.726067-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+120
+]
+},
+{
+"id": 12202,
+"__str__": "Emenda Impositiva nº 70 de 2026",
+"link_detail_backend": "/materia/12202",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-22T10:17:52Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 70,
+"ano": 2026,
+"numero_protocolo": 1410,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina R$ 20.000,00 ao acolhimento e à proteção de mulheres em situação de violência no Município de Cáceres/MT.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12202/emissao_14a467133f9cf3815c22c644_oficio-interno-44--3.032-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-22T08:58:45.550896-04:00",
+"ultima_edicao": "2026-12-22T08:57:49.750497-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+120
+]
+},
+{
+"id": 12203,
+"__str__": "Emenda Impositiva nº 71 de 2026",
+"link_detail_backend": "/materia/12203",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-22T10:20:46Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 71,
+"ano": 2026,
+"numero_protocolo": 1411,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina R$ 25.000,00 ao custeio de programas e atividades socioassistenciais para as pessoas idosas acolhidas pelo Lar das Servas de Maria, em Cáceres/MT.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12203/emissao_811e956c2b86251d7d7ef307_oficio-interno-45--3.032-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-22T09:33:56.114791-04:00",
+"ultima_edicao": "2026-12-22T09:33:40.480968-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+120
+]
+},
+{
+"id": 12204,
+"__str__": "Emenda Impositiva nº 72 de 2026",
+"link_detail_backend": "/materia/12204",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-22T10:30:06Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 72,
+"ano": 2026,
+"numero_protocolo": 1412,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina R$ 397.150,22 à contratação de serviços médicos complementares para ampliar o atendimento até as 22h na UBS do Distrito de Santo Antônio do Caramujo, em 2027.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12204/emissao_ed19cb46669f7377cc29325b_oficio-interno-47--3.032-2026_assinado_versaoimpressao.pdf",
+"data_ultima_atualizacao": "2026-12-22T09:46:21.153076-04:00",
+"ultima_edicao": "2026-12-22T09:45:58.214115-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+120
+]
+},
+{
+"id": 12205,
+"__str__": "Emenda Impositiva nº 73 de 2026",
+"link_detail_backend": "/materia/12205",
+"metadata": {
+"signs": {
+"texto_original": {
+"admin": [],
+"autores": [
+[
+"Camara Municipal Caceres",
+[
+"2026-12-22T13:08:29Z",
+"ICP-Brasil - AC SyngularID Multipla"
+]
+]
+]
+}
+}
+},
+"numero": 73,
+"ano": 2026,
+"numero_protocolo": 1413,
+"data_apresentacao": "2026-12-22",
+"tipo_apresentacao": "",
+"data_publicacao": null,
+"numero_origem_externa": "",
+"ano_origem_externa": null,
+"data_origem_externa": null,
+"apelido": "",
+"dias_prazo": null,
+"data_fim_prazo": null,
+"em_tramitacao": true,
+"polemica": false,
+"objeto": "",
+"complementar": false,
+"ementa": "Destina recursos ao custeio de consultas ginecológicas e/ou contratação de médicos na rede municipal de saúde, à aquisição de uma viatura para a Fiscalização Municipal de Trânsito, à realização de atividades e eventos culturais, turísticos e esportivos e ao apoio ao Conselho Comunitário de Segurança Pública – CONSEG, no Município de Cáceres, em 2027.",
+"indexacao": "",
+"observacao": "",
+"resultado": "",
+"texto_original": "http://sapl.caceres.mt.leg.br/media/sapl/public/materialegislativa/2026/12205/emenda_jorge_assinada.pdf",
+"data_ultima_atualizacao": "2026-12-22T09:52:57.421107-04:00",
+"ultima_edicao": "2026-12-22T09:52:37.922168-04:00",
+"tipo": 24,
+"regime_tramitacao": 4,
+"tipo_origem_externa": null,
+"local_origem_externa": null,
+"anexadas": [],
+"autores": [
+121
+]
 }
 ]
