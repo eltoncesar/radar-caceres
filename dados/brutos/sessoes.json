@@ -4590,5 +4590,33 @@
 "sessao_legislativa": 12,
 "legislatura": 3,
 "correspondencias": []
+},
+{
+"id": 683,
+"__str__": "1ª Solene da 3ª Sessão Legislativa da 20ª Legislatura",
+"link_detail_backend": "/sessao/683",
+"metadata": {},
+"cod_andamento_sessao": null,
+"painel_aberto": false,
+"data_inicio": "2027-01-01",
+"hora_inicio": "09:00",
+"hora_fim": "",
+"numero": 1,
+"data_fim": "2027-01-01",
+"url_audio": "",
+"url_video": "",
+"upload_pauta": null,
+"upload_ata": null,
+"upload_anexo": null,
+"iniciada": false,
+"finalizada": false,
+"interativa": false,
+"tema_solene": "",
+"data_ultima_atualizacao": "2027-01-01T08:48:53.458902-04:00",
+"publicar_pauta": true,
+"tipo": 3,
+"sessao_legislativa": 13,
+"legislatura": 3,
+"correspondencias": []
 }
 ]

@@ -1,5 +1,5 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "totais": {
   "parlamentares": 51,
   "mandatos": 21,
@@ -10,7 +10,7 @@
   "tipos_sessao": 4,
   "tipos_resultado": 10,
   "tipos_justificativa": 18,
-  "sessoes": 164,
+  "sessoes": 165,
   "materias_2025": 1515,
   "materias_2026": 1410,
   "autorias": 17677,
